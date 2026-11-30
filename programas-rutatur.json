@@ -1,572 +1,7 @@
 {
   "operador": "Rutatur",
-  "updatedAt": "2026-11-23T19:32:23.477Z",
+  "updatedAt": "2026-11-30T20:33:16.704Z",
   "programas": [
-    {
-      "id": "rutatur-716",
-      "rutaId": "716",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/camboriu-8-dias-5-noches-excursion-716",
-      "titulo": "CAMBORIU 8 Días (5 Noches)",
-      "subtitulo": "8 DÍAS / 5 NOCHES",
-      "duracion": "8 DÍAS / 5 NOCHES",
-      "destino": "CAMBORIU(5 Noches)",
-      "destinoSlug": "camboriu",
-      "pais": "Brasil",
-      "emoji": "🎡",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-16_66623293.png",
-      "highlights": [
-        "📍 CAMBORIU"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "sabados 21 de NOVIEMBRE 2026 - HORA - 13:30",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "21 NOVIEMBRE 2026 - 13:00hs",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "sabados 21 de NOVIEMBRE 2026 - HORA - 13:30",
-        "21 NOVIEMBRE 2026 - 13:00hs"
-      ],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-          "detalle": "",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "CAMBORIUArribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría 4 ****. Almuerzo o Cena Buffet incluida.",
-          "detalle": "03 – CAMBORIU – PLAYA DE LARANJEIRASDesayuno Buffet. Traslado a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde disfrutaremos de tiempo libre para disfrutar de sus cristalinas aguas. Podrá viajar en Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Almuerzo o Cena Buffet Incluida.",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 04",
-          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Cena Buffet. Por la noche traslado al Cristo Luz (INGRESO INCLUIDO) con ingreso incluido donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 05",
-          "lugar": "CAMBORIUDesayuno Buffet. Día libre para actividades personales.Almuerzo o Cena Buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 06",
-          "lugar": "CAMBORIU – BETO CARRERO WORLDDesayuno Buffet. Día libre para actividades personales o traslado al mayor Parque de Diversiones de América del Sur – Beto Carrero World – (Ingreso No incluido) para así disfrutar de sus maravillosas atracciones y pasar un día inolvidable. Retorno al hotel. Cena Buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 07",
-          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno ya con nuestros equipajes emprenderemos nuestro viaje de retorno con Almuerzo en Restaurante, Merienda y Desayuno abordo, vía Porto Alegre, Pelotas, Chuy para arribar a...",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 08",
-          "lugar": "MONTEVIDEO¡Llegada a nuestra ciudad y",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [
-        {
-          "nombre": "MIRAMAR 4",
-          "url": "www.hotelmiramar.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 629,
-        "promo": 299,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado",
-        "promoTexto": "PROMO U$S 629 HABITACION SINGLE 35 % MAS -MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro) -Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo) RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 www."
-      },
-      "temporada": "Noviembre 2026",
-      "notas": [
-        "butaca, servicio abordo, ni seguro)",
-        "MENORES HASTA 5 AÑOS FREE",
-        "Día 01-MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-        "COSTO DE PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 de AGOSTO (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)",
-        "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
-        "-Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)"
-      ],
-      "updatedAt": "2026-11-23T19:31:23.151Z"
-    },
-    {
-      "id": "rutatur-725",
-      "rutaId": "725",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/florianopolis-de-lujo-8-dias-excursion-725",
-      "titulo": "FLORIANOPOLIS DE LUJO 8 Días",
-      "subtitulo": "8 DÍAS / 5 NOCHES",
-      "duracion": "8 DÍAS / 5 NOCHES",
-      "destino": "FLORIANOPOLIS DE LUJO",
-      "destinoSlug": "florianopolis",
-      "pais": "Brasil",
-      "emoji": "🏖️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-22_00217285.png",
-      "highlights": [
-        "📍 FLORIANOPOLIS"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "21 de Noviembre 2026 - 13:30hs",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "para conocer el centro de la isla donde recorreremos el Mercado Municipal de Flo",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "21 de Noviembre 2026 - 13:30hs",
-        "para conocer el centro de la isla donde recorreremos el Mercado Municipal de Flo",
-        "21 DE NOVIEMBRE 2026 - Hora: 13:30"
-      ],
-      "itinerario": [],
-      "hoteles": [
-        {
-          "nombre": "JURERE BEACH VILLAGE 4 (FLORIANOPOLIS)",
-          "url": "www.jurerebeachvillage.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 799,
-        "promo": 699,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO U$S 699 Single: 35 % MAS * Seguro de Asistencia incluido* RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salidas: 21 de Noviembre 2026 - 13:30hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
-      },
-      "temporada": "Noviembre 2026",
-      "notas": [
-        "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, Merienda, Cena y Desayuno a bordo.Servicio de Open Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
-        "PRECIO PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 DE SEPTIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
-      ],
-      "updatedAt": "2026-11-23T19:31:24.534Z"
-    },
-    {
-      "id": "rutatur-824",
-      "rutaId": "824",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/termas-romanas-6-dias-excursion-824",
-      "titulo": "TERMAS ROMANAS 6 Días",
-      "subtitulo": "6 DÍAS",
-      "duracion": "6 DÍAS",
-      "destino": "TERMAS ROMANAS",
-      "destinoSlug": "termasromanas",
-      "pais": "Argentina",
-      "emoji": "♨️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-07-02_0196182.png",
-      "highlights": [
-        "📍 TERMAS ROMANAS"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "01 DICIEMBRE 2026 – 19:30 Hs.",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "por Ruta 5, vía Rivera, rumbo a un inolvidable destino. · 01 DICIEMBRE - 19:30 H",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "01 DICIEMBRE 2026 – 19:30 Hs.",
-        "por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
-        "01 DICIEMBRE - 19:30 Hs"
-      ],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEOPartida en horas de la noche desde Montevideo - TERMINAL TRES CRUCES, en modernas unidades semicama equipadas con servicio a bordo, bebidas open bar y guía acompañante durante todo el recorrido. Salida por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
-          "detalle": "",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "TERMAS ROMANASLlegada en horas de la mañana al Hotel Recanto Business, donde disfrutaremos de un desayuno en el restaurante del hotel y la presentación de sus instalaciones. Al mediodía, almuerzo con una bebida incluida. Luego realizaremos el Check In. Tarde libre para relajarse y aprovechar Termas Romanas, sus propiedades medicinales y curativas ÚNICAS que nos ofrecen sus aguas saladas o de las actividades que ofrece el complejo. Por la noche, cena incluida con una bebida y actividad.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03 al 05 – TERMAS ROMANASDías completamente libre para disfrutar de las instalaciones del complejo termal, relajarse y aprovechar las actividades del hotel a su propio ritmo. Régimen de pensión completa más bebida por comida, para que vivan una experiencia cómoda y sin preocupaciones.",
-          "lugar": "DÍA 03 al 05 – TERMAS ROMANASDías completamente libre para disfrutar de las instalaciones del complejo termal, relajarse y aprovechar las actividades del hotel a su propio ritmo. Régimen de pensión completa más bebida por comida, para que vivan una experiencia cómoda y sin preocupaciones.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 06",
-          "lugar": "TERMAS ROMANAS – MONTEVIDEODesayuno Buffet, en horario oportuno realizaremos check out. despidiéndonos de este encantador lugar. Aún tendremos tiempo libre para disfrutar antes del almuerzo incluido con una bebida por persona. En horario oportuno emprendemos nuestro viaje de retorno vía Rivera, disfrutando del paisaje y los recuerdos compartidos, para arribar en horas de la noche a Montevideo. ¡",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [],
-      "precios": {
-        "doble": 469,
-        "promo": 439,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 439*** Single: 35 % MAS RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salida 01 DICIEMBRE - 19:30 Hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
-      },
-      "temporada": "Diciembre 2026",
-      "notas": [
-        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 469 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 439"
-      ],
-      "updatedAt": "2026-11-23T19:31:25.900Z"
-    },
-    {
-      "id": "rutatur-718",
-      "rutaId": "718",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/camboriu-8-dias-excursion-718",
-      "titulo": "CAMBORIU 8 Días",
-      "subtitulo": "8 DÍAS / 5 NOCHES",
-      "duracion": "8 DÍAS / 5 NOCHES",
-      "destino": "CAMBORIU",
-      "destinoSlug": "camboriu",
-      "pais": "Brasil",
-      "emoji": "🎡",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-06-11_7462495.jpg",
-      "highlights": [
-        "📍 CAMBORIU"
-      ],
-      "fechas": [],
-      "salidas": [],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-          "detalle": "",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "CAMBORIUArribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría 4 ****. Almuerzo o Cena Buffet incluida.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03",
-          "lugar": "CAMBORIU – PLAYA DE LARANJEIRASDesayuno Buffet. Traslado a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde disfrutaremos de tiempo libre para disfrutar de sus cristalinas aguas. Podrá viajar en Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Almuerzo o Cena Buffet Incluida.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 04",
-          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Cena Buffet. Por la noche traslado al Cristo Luz (INGRESO INCLUIDO) con ingreso incluido donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 05",
-          "lugar": "CAMBORIU - AGUA DE PALMASDesayuno Buffet. En horario oportuno partida para realizar un paseo Gobernador Celso Ramos y Playa de Palmas, recorriendo playas paradisíacas que forman parte de una cadena de pequeños poblados tradicionalmente pesqueros. Tiempo libre en Playa de Palmas, ubicada frente a la Isla de Arvoredo para disfrutar de una Playa certificada \"Bandera Azul\" por cumplir con requisitos relacionados a infraestructura, seguridad, calidad del agua y la conservación y educación ambiental. En horario oportuno retorno a nuestro hotel. Por la noche cena buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 06",
-          "lugar": "CAMBORIU – BETO CARRERO WORLDDesayuno Buffet. Día libre para actividades personales o traslado al mayor Parque de Diversiones de América del Sur – Beto Carrero World – (Ingreso No incluido) para así disfrutar de sus maravillosas atracciones y pasar un día inolvidable. Retorno al hotel. Cena Buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 07",
-          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno ya con nuestros equipajes emprenderemos nuestro viaje de retorno con Almuerzo en Restaurante, Merienda y Desayuno abordo, vía Porto Alegre, Pelotas, Chuy para arribar a...",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 08",
-          "lugar": "MONTEVIDEO¡Llegada a nuestra ciudad y",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [
-        {
-          "nombre": "MIRAMAR 4",
-          "url": "www.hotelmiramar.com.br"
-        },
-        {
-          "nombre": "Valor por persona en basa doble o triple U$S 699 // PROMO U$S 599"
-        }
-      ],
-      "precios": {
-        "doble": 739,
-        "promo": 599,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado",
-        "promoTexto": "PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 DE AGOSTO 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES) OPCION 1: Incluye -Ida/Vuelta -Servicio abordo -Guia Acompañante -5 Noche de Hotel Miramar 4**** -Media Pension (Desayuno + 1 de las comidas por noche de alojamiento) -Paseos (Playa de Laranjeiras//Ascenso al Cristo Luz//traslado al Beto Carrero) -Seguro de Asistencia HOTEL:MIRAMAR 4**** www.hotelmiramar.com.br Valor por persona en basa doble o triple U$S 739 // PROMO U$S 699 SINGLE 35 % MAS OPCION 2:Incluye -Ida/Vuelta -Servicio abordo -Guia Acompañante -5 Noche de Hotel Miramar 4**** con desayuno -Seguro de Asistencia HOTEL:MIRAMAR 4**** www.hotelmiramar.com.brValor por persona en basa doble o triple U$S 699 // PROMO U$S 599 SINGLE 35 % MAS -MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro) -Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo) RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 www."
-      },
-      "temporada": "",
-      "notas": [
-        "butaca, servicio abordo, ni seguro)",
-        "MENORES HASTA 5 AÑOS FREE",
-        "Día 01 - MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-        "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
-        "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
-      ],
-      "updatedAt": "2026-11-23T19:31:27.283Z"
-    },
-    {
-      "id": "rutatur-675",
-      "rutaId": "675",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/cataratas7-dias4-noches-excursion-675",
-      "titulo": "CATARATAS 7 Días / 4 Noches",
-      "subtitulo": "7 DÍAS / 4 NOCHES",
-      "duracion": "7 DÍAS / 4 NOCHES",
-      "destino": "CATARATAS",
-      "destinoSlug": "cataratas",
-      "pais": "Cataratas",
-      "emoji": "🌊",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-22_00434443.png",
-      "highlights": [
-        "📍 FOZ DE IGUAZU"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "12:00",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "Programada: 05 de DICEMBRE 2026 - Hora de salida: 12:00 · 05 DICIEMBRE 2026 - 12",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "12:00",
-        "Programada: 05 de DICEMBRE 2026 - Hora de salida: 12:00",
-        "05 DICIEMBRE 2026 - 12:00hs"
-      ],
-      "itinerario": [],
-      "hoteles": [
-        {
-          "nombre": "Foz Plaza:",
-          "url": "www.fozplaza.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 679,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 4 años: invitado",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 619**** Single: 35 % MAS * Hotel: Foz Plaza: www.fozplaza.com.br Seguro de Asistencia incluido. * Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia) * Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 www."
-      },
-      "temporada": "",
-      "notas": [
-        "butaca ni seguro de asistencia)",
-        "Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos:\nSIN CARGO",
-        "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con servicio a bordo, Merienda, Cena. Servicio de Open-Bar y guía acompañante durante todo el recorrido. Ingreso a territorio argentino y continuación hacia...",
-        "Valor de la excursión por persona, para alojamiento en habitaciones doble/triple: U$S 679 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 619",
-        "Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos:",
-        "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
-        "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
-      ],
-      "updatedAt": "2026-11-23T19:31:28.654Z"
-    },
-    {
-      "id": "rutatur-726",
-      "rutaId": "726",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/jurere-8-dias-5-noches-excursion-726",
-      "titulo": "JURERE 8 DIAS (5 NOCHES)",
-      "subtitulo": "8 DÍAS / 5 NOCHES",
-      "duracion": "8 DÍAS / 5 NOCHES",
-      "destino": "JURERE 8 DIAS (5 NOCHES)",
-      "destinoSlug": "jurere",
-      "pais": "Brasil",
-      "emoji": "🏖️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-22_0020244.png",
-      "highlights": [],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "para conocer el centro de la isla donde recorreremos el Mercado Municipal de Flo",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "05 DE DICIEMBRE 2026 - Hora: 13.30. · 05 DE DICIEMBRE 2026 HORA 13:30",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "para conocer el centro de la isla donde recorreremos el Mercado Municipal de Flo",
-        "05 DE DICIEMBRE 2026 - Hora: 13.30.",
-        "05 DE DICIEMBRE 2026 HORA 13:30"
-      ],
-      "itinerario": [],
-      "hoteles": [
-        {
-          "nombre": "JURERE BEACH VILLAGE 4 (FLORIANOPOLIS)",
-          "url": "www.jurerebeachvillage.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 799,
-        "promo": 739,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO U$S 739 Single: 35 % MAS * Seguro de Asistencia incluido* RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 SALIDA 05 DE DICIEMBRE 2026 HORA 13:30 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
-      },
-      "temporada": "",
-      "notas": [
-        "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, Merienda, Cena y Desayuno a bordo.Servicio de Open Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
-        "PRECIO PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 DE SEPTIEMBRE 2025 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
-      ],
-      "updatedAt": "2026-11-23T19:31:30.044Z"
-    },
-    {
-      "id": "rutatur-811",
-      "rutaId": "811",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/camboriufazzenda-park-8-dias-excursion-811",
-      "titulo": "CAMBORIU + FAZZENDA PARK 8 Días",
-      "subtitulo": "8 DÍAS / 3 NOCHES",
-      "duracion": "8 DÍAS / 3 NOCHES",
-      "destino": "CAMBORIU + FAZZENDA PARK",
-      "destinoSlug": "fazzenda",
-      "pais": "Brasil",
-      "emoji": "🌿",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-16_65405141.png",
-      "highlights": [
-        "📍 CAMBORIU",
-        "📍 PLAYA DE LARANJEIRAS"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "13 de Junio 2026 - HORA - 13:30",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "05 de Diciembre - 13:30hs",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "13 de Junio 2026 - HORA - 13:30",
-        "05 de Diciembre - 13:30hs"
-      ],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-          "detalle": "",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "CAMBORIUArribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría 4 **** Almuerzo o Cena Buffet incluida.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03",
-          "lugar": "CAMBORIU, RUEDA GIGANTE, CRISTO LUZDesayuno Buffet. Comenzamos el día rumbo a la imponente Súper Rueda Gigante (Ingreso Incluido). Prepárate para alucinar con una vista en 360 grados que combina la majestuosidad de la Mata Atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet incluida. Por la noche traslado al Cristo Luz con (ingreso Incluido) donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 04",
-          "lugar": "PLAYA DE LARANJEIRAS",
-          "detalle": "Desayuno Buffet. en horario indicado, Nos trasladaremos hacia la imponente Terminal del Parque Unipraias. Prepárate para vivir una experiencia única al viajar en su clásico teleférico, cuyas estaciones te permitirán sobrevolar la exuberante Mata Atlántica y disfrutar de las vistas panorámicas más fascinantes de toda la región. (ingreso Incluido), Descendemos a la paradisíaca Playa de Laranjeiras, un rincón de aguas cristalinas ideal para relajarte, desconectar y disfrutar de tiempo libre a puro sol y naturaleza. Almuerzo o cena Incluido.",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 05",
-          "lugar": "CAMBORIU - FAZZENDA PARKDesayuno Buffet. En horario oportuno partida hacia la localidad de Gaspar donde nos alojaremos en la paradisíaca Fazzenda Park Resort 5**** Check Inn hora 15.00. Resto del día libre para disfrutar de sus múltiples opciones de placer. Para recorrerlo a pie, a caballo, en carreta, en pedalinhos, disfrutar de sus piscinas, pescar en sus lagos, realizar deportes o la actividad que más nos guste. Por la tarde tendremos un exquisito Café Colonial y por la noche nos espera una deliciosa Cena Buffet con la riqueza de un menú regional y casero que nos hará experimentar el placer de un buen plato.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "Día 06 FAZZENDA PARKDesayuno Buffet. Día eternamente libre para disfrutar del RESORT MAS GRANDE DEL SUR DE BRASIL. All Inclusive.",
-          "lugar": "Día 06 FAZZENDA PARKDesayuno Buffet. Día eternamente libre para disfrutar del RESORT MAS GRANDE DEL SUR DE BRASIL. All Inclusive.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 07",
-          "lugar": "FAZZENDA PARK - BRUSQUE - CAMBORIUDesayuno Buffet. Mañana libre. Almuerzo Buffet. En horario emprendemos nuestro viaje de retorno visitando la ciudad de BRUSQUE principal centro de venta de artículos de lana y algodón del estado, donde dispondremos de tiempo libre para recorrer su principal centro comercial, continuamos nuestro viaje con Merienda y Desayuno abordo via Porto Alegre, Pelotas, Chuy para arribar a...",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 08",
-          "lugar": "MONTEVIDEO¡Llegada a nuestra ciudad y",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [
-        {
-          "nombre": "MIRAMAR 4",
-          "url": "www.hotelmiramar.com.br"
-        },
-        {
-          "nombre": "RESORT FAZZENDA PARK 5",
-          "url": "www.fazzenda.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 1059,
-        "promo": 299,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 989 HABITACION SINGLE 35 % MAS HOTELES: MIRAMAR 4**** www.hotelmiramar.com.br RESORT FAZZENDA PARK 5***** www.fazzenda.com.br -Menores hasta 5 años inclusive free (máximo 1 por habitación, acompañado mínimo con 2 adultos pagantes en la misma habitación, no les corresponde butaca, servicio abordo ni seguro de asistencia) -Menores de 6 a 12 años inclusive, Costo U$S 699 // Promo U$S 639 (acompañado mínimo con 2 adultos pagantes por habitación).-Costo de la butaca para menores hasta 5 años 345 U$S//PROMO U$S 299, incluye, butaca, servicio abordo y seguro de asistencia. RUTATUR: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️ 2902 4142 - 098 486 487 ☎️2709 8345 - 097 000 063 www."
-      },
-      "temporada": "Junio 2026",
-      "notas": [
-        "butaca, servicio abordo ni seguro de asistencia)",
-        "Menores hasta 5 años inclusive free",
-        "Día 01-MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-        "-Menores hasta 5 años inclusive free (máximo 1 por habitación, acompañado mínimo con 2 adultos pagantes en la misma habitación, no les corresponde butaca, servicio abordo ni seguro de asistencia)",
-        "-Menores de 6 a 12 años inclusive, Costo U$S 699 // Promo U$S 639 (acompañado mínimo con 2 adultos pagantes por habitación).-Costo de la butaca para menores hasta 5 años 345 U$S//PROMO U$S 299, incluye, butaca, servicio abordo y seguro de asistencia."
-      ],
-      "updatedAt": "2026-11-23T19:31:31.423Z"
-    },
     {
       "id": "rutatur-830",
       "rutaId": "830",
@@ -671,63 +106,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "- Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-11-23T19:31:32.806Z"
-    },
-    {
-      "id": "rutatur-727",
-      "rutaId": "727",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/navidad-en-camboriu-8-dias-excursion-727",
-      "titulo": "NAVIDAD EN CAMBORIU 8 Días",
-      "subtitulo": "8 DÍAS",
-      "duracion": "8 DÍAS",
-      "destino": "NAVIDAD EN CAMBORIU",
-      "destinoSlug": "camboriu",
-      "pais": "Brasil",
-      "emoji": "🎡",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-06-20_28271478.png",
-      "highlights": [
-        "📍 CAMBORIU"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "Sábado 19 DE DICIEMBRE 2026 - 13:30",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "19 DE DICIEMBRE 2026",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "Sábado 19 DE DICIEMBRE 2026 - 13:30",
-        "19 DE DICIEMBRE 2026"
-      ],
-      "itinerario": [],
-      "hoteles": [
-        {
-          "nombre": "MIRAMAR 4",
-          "url": "www.hotelmiramar.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 779,
-        "promo": 719,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado",
-        "promoTexto": "PROMO U$S 719 HABITACION SINGLE 35 % MAS -MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro) -Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo) RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 SALIDA 19 DE DICIEMBRE 2026 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
-      },
-      "temporada": "Diciembre 2026",
-      "notas": [
-        "butaca, servicio abordo, ni seguro)",
-        "MENORES HASTA 5 AÑOS FREE",
-        "Costo de promo valido señando con 30 % contado hasta el 31 de Octubre 2026(cupos de promo limitados, no acumulables con otras promociones)",
-        "-MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
-        "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
-      ],
-      "updatedAt": "2026-11-23T19:31:34.181Z"
+      "updatedAt": "2026-11-30T20:32:27.405Z"
     },
     {
       "id": "rutatur-833",
@@ -799,15 +178,20 @@
       ],
       "precios": {
         "doble": 619,
-        "promo": 579,
         "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 579*** Single: 35 % MAS RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salida 22 de Diciembre - 19:30hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 579*** Single: 35 % MAS *MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo). *MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación. RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salida 22 de Diciembre - 19:30hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
       },
       "temporada": "Diciembre 2026",
       "notas": [
-        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 619 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 579"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 619 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 579",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
+        "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-11-23T19:31:35.570Z"
+      "updatedAt": "2026-11-30T20:32:28.788Z"
     },
     {
       "id": "rutatur-728",
@@ -815,20 +199,20 @@
       "operador": "rutatur",
       "sourceUrl": "https://www.rutatur.com/fin-de-ano-en-camboriu-8-dias-excursion-728",
       "titulo": "FIN DE AÑO EN CAMBORIU 8 Días",
-      "subtitulo": "8 DÍAS",
-      "duracion": "8 DÍAS",
+      "subtitulo": "8 DÍAS / 5 NOCHES",
+      "duracion": "8 DÍAS / 5 NOCHES",
       "destino": "FIN DE AÑO EN CAMBORIU",
       "destinoSlug": "camboriu",
       "pais": "Brasil",
       "emoji": "🎡",
       "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-24_45804264.png",
       "highlights": [
-        "📍 CAMBORIU"
+        "📍 CAMBORIÚ"
       ],
       "fechas": [
         {
           "label": "Salida",
-          "value": "CONFIRMADA Sábado 27 DE DICIEMBRE 2026 - 13:30hs",
+          "value": "confirmada: Sábado 27 de diciembre de 2026 – 13:30 hs.",
           "gold": true
         },
         {
@@ -838,31 +222,28 @@
         }
       ],
       "salidas": [
-        "CONFIRMADA Sábado 27 DE DICIEMBRE 2026 - 13:30hs",
+        "confirmada: Sábado 27 de diciembre de 2026 – 13:30 hs.",
         "27 de DICIEMBRE 2026 - Hora 13:30"
       ],
-      "itinerario": [],
-      "hoteles": [
+      "itinerario": [
         {
-          "nombre": "CAMBORIU, Br",
-          "ciudad": "MIRAMAR****"
+          "dia": "DÍA 01",
+          "lugar": "MONTEVIDEONos encontramos en Terminal Tres Cruces para iniciar el viaje por Rocha y el Chuy hacia el sur de Brasil, pasando por Pelotas y Porto Alegre, con la alegría de poner rumbo a nuestras vacaciones de fin de año...Día 02 – CAMBORIÚArribo al principal balneario del estado de Santa Catarina. Alojamiento en el Hotel Miramar 4*, con una ubicación privilegiada a pasos de la playa y del centro comercial, e impuestos incluidos. Resto del día libre para comenzar a disfrutar de la ciudad y el mar. Por la noche, cena buffet.Día 03 – CAMBORIÚ – PLAYA DE LARANJEIRASDesayuno buffet. En horario oportuno nos dirigiremos a la terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras, donde dispondremos de tiempo libre para disfrutar de sus aguas cristalinas. El recorrido en teleférico a través de sus estaciones nos permitirá atravesar la Mata Atlántica y contemplar las vistas panorámicas más bonitas de la región. Almuerzo o cena buffet.Día 04 – CAMBORIÚDesayuno buffet. Día libre para disfrutar de las playas o, de forma opcional, conocer una de las atracciones más destacadas del balneario: la Súper Rueda Gigante (FG Big Wheel), que con sus 82 metros de altura permite admirar en 360 grados la Mata Atlántica, el mar y toda la extensión de una de las playas más famosas de Brasil. Almuerzo o cena buffet. Por la noche, traslado al Cristo Luz con ingreso incluido, donde bailaremos y disfrutaremos de una espectacular vista nocturna con Camboriú a nuestros pies.Día 05 – CAMBORIÚ – GOVERNADOR CELSO RAMOS – PALMASDesayuno buffet. En horario oportuno partiremos para realizar un paseo por Governador Celso Ramos y Playa de Palmas, recorriendo playas paradisíacas que forman parte de una cadena de pequeños poblados tradicionalmente pesqueros. Tiempo libre en Playa de Palmas, ubicada frente a la Isla de Arvoredo, para disfrutar de una playa certificada con el sello internacional \"Bandera Azul\" por su infraestructura, seguridad, calidad del agua y conservación ambiental. En horario oportuno, retorno a nuestro hotel. Por la noche, Cena Buffet de Fin de Año. Día 06 – CAMBORIÚ – BETO CARRERO WORLDDesayuno buffet. Día libre para actividades personales o traslado al mayor parque de diversiones de América del Sur —Beto Carrero World— (ingreso no incluido), para disfrutar de sus maravillosas atracciones y vivir una jornada inolvidable. Retorno al hotel y cena buffet.Día 07 – CAMBORIÚDesayuno buffet. En horario oportuno, ya con nuestros equipajes, emprenderemos nuestro viaje de retorno con almuerzo en restaurante, merienda y desayuno a bordo, vía Porto Alegre, Pelotas y Chuy, para arribar a...Día 08 – MONTEVIDEO¡Llegada a nuestra ciudad y",
+          "detalle": "",
+          "first": true,
+          "last": true
         }
       ],
+      "hoteles": [],
       "precios": {
-        "doble": 988,
-        "promo": 889,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 889 HABITACION SINGLE 35 % MAS -MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro) -Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo) RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 SALIDA 27 de DICIEMBRE 2026 - Hora 13:30 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+        "menorGratis": "Menores hasta 5 años: invitado"
       },
       "temporada": "Diciembre 2026",
       "notas": [
-        "butaca, servicio abordo, ni seguro)",
-        "MENORES HASTA 5 AÑOS FREE",
-        "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
-        "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
+        "butaca, servicio a bordo ni seguro).Costo butaca: USD 299 (incluye seguro y servicio a bordo).RUTATUR INTERNACIONALPocitos: Av",
+        "Menores hasta 5 años: FREE"
       ],
-      "updatedAt": "2026-11-23T19:31:36.948Z"
+      "updatedAt": "2026-11-30T20:32:30.169Z"
     },
     {
       "id": "rutatur-729",
@@ -912,7 +293,7 @@
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-11-23T19:31:38.325Z"
+      "updatedAt": "2026-11-30T20:32:31.540Z"
     },
     {
       "id": "rutatur-744",
@@ -954,7 +335,7 @@
       },
       "temporada": "",
       "notas": [],
-      "updatedAt": "2026-11-23T19:31:39.689Z"
+      "updatedAt": "2026-11-30T20:32:32.915Z"
     },
     {
       "id": "rutatur-755",
@@ -1059,7 +440,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-11-23T19:31:41.059Z"
+      "updatedAt": "2026-11-30T20:32:34.284Z"
     },
     {
       "id": "rutatur-827",
@@ -1184,16 +565,21 @@
       ],
       "precios": {
         "doble": 1269,
-        "promo": 1189,
+        "promo": 599,
         "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 1189*** Single 35 % MAS ****SEGURO DE ASISTENCIA INCLUIDO**** HOTELES:NACIONAL INN - CURITIBA - www.nacionalinn.com.br COPACABANA MAR-RIO www.copacabanamar.com.brMIRAMAR - www.miramar.com.br Av. Brasil 3129 - 2709 8345 - 2902 4142 Montevideo – Uruguaywww."
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 1189*** Single 35 % MAS * MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 599 (Incluye seguro y servicio a bordo). ****SEGURO DE ASISTENCIA INCLUIDO**** HOTELES:NACIONAL INN - CURITIBA - www.nacionalinn.com.br COPACABANA MAR-RIO www.copacabanamar.com.brMIRAMAR - www.miramar.com.br Av. Brasil 3129 - 2709 8345 - 2902 4142 Montevideo – Uruguaywww."
       },
       "temporada": "",
       "notas": [
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
         "Día 01 – MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con Desayuno, Merienda, Almuerzo y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre, Florianópolis y...",
-        "Precio Por Persona hab. Doble o Triple U$S 1269 - PROMO PAGO CONTADO O TRANSFERENCIA U$S 1189"
+        "Precio Por Persona hab. Doble o Triple U$S 1269 - PROMO PAGO CONTADO O TRANSFERENCIA U$S 1189",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 599 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-11-23T19:31:42.418Z"
+      "updatedAt": "2026-11-30T20:32:35.651Z"
     },
     {
       "id": "rutatur-799",
@@ -1291,7 +677,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-11-23T19:31:43.784Z"
+      "updatedAt": "2026-11-30T20:32:37.030Z"
     },
     {
       "id": "rutatur-772",
@@ -1359,15 +745,18 @@
       "hoteles": [],
       "precios": {
         "doble": 519,
-        "promo": 489,
         "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 489*** Single: 35 % MAS RUTATUR INTERNACIONAL: * Pocitos: Av. Brasil, 3129☎ 2709 8345 - 097 000 063 Salida 19 de Enero 2027 - 19:30 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+        "menorGratis": "Menores hasta 5 años: invitado"
       },
       "temporada": "",
       "notas": [
-        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 519 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 489"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
+        "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-11-23T19:31:45.154Z"
+      "updatedAt": "2026-11-30T20:32:38.399Z"
     },
     {
       "id": "rutatur-844",
@@ -1424,7 +813,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:31:46.524Z"
+      "updatedAt": "2026-11-30T20:32:39.782Z"
     },
     {
       "id": "rutatur-841",
@@ -1499,13 +888,19 @@
         }
       ],
       "precios": {
-        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
+        "doble": 259,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% *MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
       },
       "temporada": "Enero 2027",
       "notas": [
-        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-11-23T19:31:47.896Z"
+      "updatedAt": "2026-11-30T20:32:41.163Z"
     },
     {
       "id": "rutatur-846",
@@ -1580,11 +975,18 @@
         }
       ],
       "precios": {
-        "promoTexto": "PROMO PAGO CONTADO: US$ 738Habitación Single: + 35% INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - Montevideo Teléfono: 2709 8345WhatsApp: 098 486 487 // 097 000 063 Web: www."
+        "doble": 299,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 738Habitación Single: + 35% * MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - Montevideo Teléfono: 2709 8345WhatsApp: 098 486 487 // 097 000 063 Web: www."
       },
       "temporada": "Enero 2027",
-      "notas": [],
-      "updatedAt": "2026-11-23T19:31:49.262Z"
+      "notas": [
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
+      ],
+      "updatedAt": "2026-11-30T20:32:42.551Z"
     },
     {
       "id": "rutatur-767",
@@ -1655,15 +1057,20 @@
       "hoteles": [],
       "precios": {
         "doble": 519,
-        "promo": 489,
         "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 489*** Single: 35 % MAS RUTATUR INTERNACIONAL: * Pocitos: Av. Brasil, 3129☎ 2709 8345 - 097 000 063 Salida 06 de FEBRERO 2027 - 19:30 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 489*** Single: 35 % MAS *MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo). *MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación. RUTATUR INTERNACIONAL: * Pocitos: Av. Brasil, 3129☎ 2709 8345 - 097 000 063 Salida 06 de FEBRERO 2027 - 19:30 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
       },
       "temporada": "",
       "notas": [
-        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 519 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 489"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 519 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 489",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
+        "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-11-23T19:31:50.629Z"
+      "updatedAt": "2026-11-30T20:32:43.916Z"
     },
     {
       "id": "rutatur-765",
@@ -1762,7 +1169,7 @@
         "Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos:",
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia) Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:31:51.995Z"
+      "updatedAt": "2026-11-30T20:32:45.287Z"
     },
     {
       "id": "rutatur-732",
@@ -1862,7 +1269,7 @@
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-11-23T19:31:53.351Z"
+      "updatedAt": "2026-11-30T20:32:46.662Z"
     },
     {
       "id": "rutatur-743",
@@ -1932,7 +1339,7 @@
         "butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142"
       ],
-      "updatedAt": "2026-11-23T19:31:54.721Z"
+      "updatedAt": "2026-11-30T20:32:48.026Z"
     },
     {
       "id": "rutatur-745",
@@ -1977,7 +1384,7 @@
         "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, Merienda, Cena y Desayuno a bordo.Servicio de Open Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "PROMO VALIDA SEÑANDO CON 30% CONTADO HASTA EL 30 DE NOVIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-11-23T19:31:56.082Z"
+      "updatedAt": "2026-11-30T20:32:49.389Z"
     },
     {
       "id": "rutatur-756",
@@ -2082,7 +1489,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-11-23T19:31:57.444Z"
+      "updatedAt": "2026-11-30T20:32:50.753Z"
     },
     {
       "id": "rutatur-813",
@@ -2179,7 +1586,7 @@
       },
       "temporada": "Febrero 2027",
       "notas": [],
-      "updatedAt": "2026-11-23T19:31:58.821Z"
+      "updatedAt": "2026-11-30T20:32:52.123Z"
     },
     {
       "id": "rutatur-842",
@@ -2254,13 +1661,19 @@
         }
       ],
       "precios": {
-        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
+        "doble": 259,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% *MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
       },
       "temporada": "Marzo 2027",
       "notas": [
-        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-11-23T19:32:00.189Z"
+      "updatedAt": "2026-11-30T20:32:53.489Z"
     },
     {
       "id": "rutatur-723",
@@ -2352,7 +1765,7 @@
         "Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "VALOR DE PROMO VALIDO SEÑANDO CON 30 % CONTADO HASTA EL 15 DE NOVIEMBRE 2026. (CUPOS LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-11-23T19:32:01.564Z"
+      "updatedAt": "2026-11-30T20:32:54.852Z"
     },
     {
       "id": "rutatur-741",
@@ -2422,7 +1835,7 @@
         "- MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-11-23T19:32:02.962Z"
+      "updatedAt": "2026-11-30T20:32:56.217Z"
     },
     {
       "id": "rutatur-742",
@@ -2526,9 +1939,9 @@
       "temporada": "",
       "notas": [
         "butaca, servicio abordo y seguro de asistencia.",
-        "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
+        "- (menores hasta 4 años): U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-11-23T19:32:04.332Z"
+      "updatedAt": "2026-11-30T20:32:57.579Z"
     },
     {
       "id": "rutatur-739",
@@ -2586,7 +1999,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:32:05.694Z"
+      "updatedAt": "2026-11-30T20:32:58.939Z"
     },
     {
       "id": "rutatur-760",
@@ -2673,7 +2086,7 @@
         "Menores hasta 3 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299 - Incluye, butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:32:07.059Z"
+      "updatedAt": "2026-11-30T20:33:00.303Z"
     },
     {
       "id": "rutatur-746",
@@ -2726,7 +2139,7 @@
         "Valor de la Excursión por persona, con Media Pensión y paseos, para alojamiento en habitación Doble o Triple Luxo: U$S 849 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 799Single: 35 % MAS",
         "Valor por persona, con Media Pensión y SIN PASEOS, para alojamiento en habitación Doble o Triple Luxo: U$S 809 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 759Single: 35 % MAS"
       ],
-      "updatedAt": "2026-11-23T19:32:08.425Z"
+      "updatedAt": "2026-11-30T20:33:01.668Z"
     },
     {
       "id": "rutatur-783",
@@ -2822,7 +2235,7 @@
       "precios": {
         "doble": 749,
         "promo": 429,
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 699*** *** CONSULTA PROMO PAGO CONTADO*** ***MENORES HASTA 6 AÑOS - U$S 299*** *** MENORES DE 7 HASTA 12 AÑOS - U$S 429*** ****SEGURO DE ASISTENCIA INCLUIDO**** HOTEL: GRAND SUITES FAMILY RESORT/ALL INCLUSIVE* - ITÁ: - www.grandsuites.com.br - Con nuestro servicio ALL INCLUSIVE* podrás relajarte, descansar y aprovechar al máximo cada momento de tu estancia. Estamos dedicados a brindar una experiencia verdaderamente innovadora, donde cada detalle se planifica cuidadosamente para su comodidad y satisfacción. El sistema All Inclusive* del Grand Suites Family Resort ITÁ, incluye los siguientes servicios y ventajas: Alojamiento: La excelencia de nuestras habitaciones es uno de los pilares fundamentales de nuestra hospitalidad. Nuestra prioridad es brindar el máximo confort y bienestar a nuestros huéspedes, y nuestras suites han sido meticulosamente diseñadas para satisfacer sus necesidades. (INCLUIDO) Comidas :Incluye desayuno brasileño tipo buffet, copetín en la piscina, almuerzo, café colonial y cena. (INCLUIDAS) Bebidas no alcohólicas: (INCLUIDAS)Agua con/sin gas;Tés;Coca-Cola, Fanta y Sprite;Café;Capuchino;Jugos de piña, maracuyá, naranja y limón;Cerveza sin alcohol. Bebidas alcohólicas: (INCLUIDAS)Cerveza de barril pilsen premium;Cerveza Stella, Budweiser y Malzebier. Bebidas con/sin alcohol: (INCLUIDAS)Caipirinha con vodka, cachaça o steinhaeger;Vino tinto (servido por copa);Vino blanco (servido por copa). Actividades: (INCLUIDAS) Piscinas climatizadas en un ambiente relajante para que te relajes al atardecer. 5 piscinas climatizadas, una cubierta, piscina para niños y un bar adentro de la piscina, para el máximo descanso de tus familiares y amigos. Sala de juegos y games:¡Para que nadie pueda quedarse quieto!Salas de juegos para todas las edades. ¡Piscina, gripe, ping-pong, cartas y bolos! Kids Club Grand Suites: (INCLUIDO)¡Diversión todo el tiempo para los niños!El Grand Suites Family Resort cuenta con un equipo de recreación preparado para divertir y deleitar a tus hijos. Recreación: (INCLUIDO)Grand Suites cuentan con recreación especializada por grupos de edades a partir de 3 años, de 9 a 23 horas.Contamos con espacios y actividades para que los niños aprendan y se diviertan al mismo tiempo, y los adultos se relajen y disfruten de su estadía en nuestro resort.La recreación está especializada por grupos de edades, dividida en las siguientes categorías: 03 a 06 años, 07 a 12 años, 13 a 17 años y adultos. De esta forma las actividades son apropiadas para las edades de cada grupo. ¡A disfrutar!"
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 699*** *** CONSULTA PROMO PAGO CONTADO*** ***MENORES HASTA 6 AÑOS - U$S 299*** *** MENORES DE 7 HASTA 12 AÑOS - U$S 429*** ****SEGURO DE ASISTENCIA INCLUIDO**** HOTEL: GRAND SUITES FAMILY RESORT/ALL INCLUSIVE* - ITÁ: - www.grandsuites.com.br - Con nuestro servicio ALL INCLUSIVE* podrás relajarte, descansar y aprovechar al máximo cada momento de tu estancia. Estamos dedicados a brindar una experiencia verdaderamente innovadora, donde cada detalle se planifica cuidadosamente para su comodidad y satisfacción. El sistema All Inclusive* del Grand Suites Family Resort ITÁ, incluye los siguientes servicios y ventajas: Alojamiento: La excelencia de nuestras habitaciones es uno de los pilares fundamentales de nuestra hospitalidad. Nuestra prioridad es brindar el máximo confort y bienestar a nuestros huéspedes, y nuestras suites han sido meticulosamente diseñadas para satisfacer sus necesidades. (INCLUIDO) Comidas :Incluye desayuno brasileño tipo buffet, copetín en la piscina, almuerzo, café colonial y cena. (INCLUIDAS) Bebidas no alcohólicas: (INCLUIDAS)Agua con/sin gas; Tés; Coca-Cola, Fanta y Sprite; Café; Capuchino; Jugos de piña, maracuyá, naranja y limón; Cerveza sin alcohol. Bebidas alcohólicas: (INCLUIDAS)Cerveza de barril pilsen premium;Cerveza Stella, Budweiser y Malzebier. Bebidas con/sin alcohol: (INCLUIDAS)Caipirinha con vodka, cachaça o steinhaeger;Vino tinto (servido por copa);Vino blanco (servido por copa). Actividades: (INCLUIDAS) Piscinas climatizadas en un ambiente relajante para que te relajes al atardecer. 5 piscinas climatizadas, una cubierta, piscina para niños y un bar adentro de la piscina, para el máximo descanso de tus familiares y amigos. Sala de juegos y games:¡Para que nadie pueda quedarse quieto!Salas de juegos para todas las edades. ¡Piscina, gripe, ping-pong, cartas y bolos! Kids Club Grand Suites: (INCLUIDO)¡Diversión todo el tiempo para los niños!El Grand Suites Family Resort cuenta con un equipo de recreación preparado para divertir y deleitar a tus hijos. Recreación: (INCLUIDO) Grand Suites cuentan con recreación especializada por grupos de edades a partir de 3 años, de 9 a 23 horas.Contamos con espacios y actividades para que los niños aprendan y se diviertan al mismo tiempo, y los adultos se relajen y disfruten de su estadía en nuestro resort.La recreación está especializada por grupos de edades, dividida en las siguientes categorías: 03 a 06 años, 07 a 12 años, 13 a 17 años y adultos. De esta forma las actividades son apropiadas para las edades de cada grupo. ¡A disfrutar! 2902 4142 - 098 486 487 Pocitos: Av. Brasil 3129 - 2709 8345 - 097 000 063 Montevideo – Uruguay www."
       },
       "temporada": "Marzo 2027",
       "notas": [
@@ -2830,7 +2243,7 @@
         "MENORES HASTA 6 AÑOS - U$S 299",
         "MENORES DE 7 HASTA 12 AÑOS - U$S 429"
       ],
-      "updatedAt": "2026-11-23T19:32:09.789Z"
+      "updatedAt": "2026-11-30T20:33:03.031Z"
     },
     {
       "id": "rutatur-735",
@@ -2907,7 +2320,7 @@
         "Valor de promo valido señando con 30 % contado hasta el 30 de Noviembre 2026(cupos de promo limitados, no acumulables con otras promociones)",
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-11-23T19:32:11.153Z"
+      "updatedAt": "2026-11-30T20:33:04.409Z"
     },
     {
       "id": "rutatur-838",
@@ -2975,11 +2388,18 @@
       "hoteles": [],
       "precios": {
         "doble": 539,
-        "singleLabel": "Habitación Single: +35% adicional"
+        "singleLabel": "Habitación Single: +35% adicional",
+        "menorGratis": "Menores hasta 5 años: invitado"
       },
       "temporada": "",
-      "notas": [],
-      "updatedAt": "2026-11-23T19:32:12.519Z"
+      "notas": [
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
+        "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
+      ],
+      "updatedAt": "2026-11-30T20:33:05.795Z"
     },
     {
       "id": "rutatur-807",
@@ -3069,7 +2489,7 @@
         "- 1 MENOR HASTA 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-11-23T19:32:13.881Z"
+      "updatedAt": "2026-11-30T20:33:07.161Z"
     },
     {
       "id": "rutatur-840",
@@ -3174,13 +2594,19 @@
         }
       ],
       "precios": {
-        "promoTexto": "PROMO PAGO CONTADO: US$ 839 Habitación Single + 35% INFORMACIÓN Y RESERVAS: Dirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345WhatsApp: 098 486 487 Web: www."
+        "doble": 299,
+        "menorGratis": "Menores hasta 4 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 839 Habitación Single + 35% * MENORES HASTA 4 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVAS: Dirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345WhatsApp: 098 486 487 Web: www."
       },
       "temporada": "Marzo 2027",
       "notas": [
-        "Habitación Doble / Triple: US$ 899 | PROMO PAGO CONTADO: US$ 839"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 4 AÑOS FREE",
+        "Habitación Doble / Triple: US$ 899 | PROMO PAGO CONTADO: US$ 839",
+        "MENORES HASTA 4 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-11-23T19:32:15.244Z"
+      "updatedAt": "2026-11-30T20:33:08.523Z"
     },
     {
       "id": "rutatur-843",
@@ -3255,13 +2681,19 @@
         }
       ],
       "precios": {
-        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
+        "doble": 259,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 529Habitación Single: + 35% *MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - MontevideoTeléfono: 2709 8345 WhatsApp: 098 486 487 // 097 000 063 Web: www."
       },
       "temporada": "Marzo 2027",
       "notas": [
-        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%"
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Habitación Doble / Triple : US$ 569 | PROMO PAGO CONTADO: US$ 529Habitación Single: + 35%",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-11-23T19:32:16.612Z"
+      "updatedAt": "2026-11-30T20:33:09.884Z"
     },
     {
       "id": "rutatur-757",
@@ -3347,7 +2779,7 @@
         "-- Menores hasta 7 años, máximo 1 por habitación acompañado de 2 adultos: VALOR U$S 299",
         "(INCLUYE servicio a bordo, butaca y seguro de asistencia)"
       ],
-      "updatedAt": "2026-11-23T19:32:17.977Z"
+      "updatedAt": "2026-11-30T20:33:11.248Z"
     },
     {
       "id": "rutatur-815",
@@ -3404,7 +2836,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:32:19.358Z"
+      "updatedAt": "2026-11-30T20:33:12.612Z"
     },
     {
       "id": "rutatur-749",
@@ -3501,7 +2933,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple - U$S 749 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 699"
       ],
-      "updatedAt": "2026-11-23T19:32:20.732Z"
+      "updatedAt": "2026-11-30T20:33:13.982Z"
     },
     {
       "id": "rutatur-845",
@@ -3558,7 +2990,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-11-23T19:32:22.096Z"
+      "updatedAt": "2026-11-30T20:33:15.344Z"
     },
     {
       "id": "rutatur-750",
@@ -3654,7 +3086,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple U$S 749 // PROMO PAGO CONTADO O TRANSFERENENCIA U$S 699"
       ],
-      "updatedAt": "2026-11-23T19:32:23.476Z"
+      "updatedAt": "2026-11-30T20:33:16.704Z"
     }
   ]
 }
