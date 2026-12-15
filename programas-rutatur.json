@@ -1,6 +1,6 @@
 {
   "operador": "Rutatur",
-  "updatedAt": "2026-12-07T21:04:02.496Z",
+  "updatedAt": "2026-12-15T04:07:25.015Z",
   "programas": [
     {
       "id": "rutatur-830",
@@ -106,7 +106,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "- Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-07T21:03:06.709Z"
+      "updatedAt": "2026-12-15T04:06:19.092Z"
     },
     {
       "id": "rutatur-833",
@@ -191,7 +191,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-07T21:03:08.114Z"
+      "updatedAt": "2026-12-15T04:06:20.511Z"
     },
     {
       "id": "rutatur-728",
@@ -243,7 +243,7 @@
         "butaca, servicio a bordo ni seguro).Costo butaca: USD 299 (incluye seguro y servicio a bordo).RUTATUR INTERNACIONALPocitos: Av",
         "Menores hasta 5 años: FREE"
       ],
-      "updatedAt": "2026-12-07T21:03:09.528Z"
+      "updatedAt": "2026-12-15T04:06:21.922Z"
     },
     {
       "id": "rutatur-729",
@@ -352,7 +352,7 @@
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)",
         "(CONSULTAR POR MENOR DE HASTA 10 AÑOS ACOMPAÑADO DE 2 ADULTOS EN LA MISMA HABITACIÓN)"
       ],
-      "updatedAt": "2026-12-07T21:03:10.926Z"
+      "updatedAt": "2026-12-15T04:06:23.341Z"
     },
     {
       "id": "rutatur-744",
@@ -394,7 +394,7 @@
       },
       "temporada": "",
       "notas": [],
-      "updatedAt": "2026-12-07T21:03:12.333Z"
+      "updatedAt": "2026-12-15T04:06:24.738Z"
     },
     {
       "id": "rutatur-755",
@@ -499,7 +499,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-07T21:03:13.735Z"
+      "updatedAt": "2026-12-15T04:06:26.153Z"
     },
     {
       "id": "rutatur-827",
@@ -638,7 +638,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 599 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:15.126Z"
+      "updatedAt": "2026-12-15T04:06:27.553Z"
     },
     {
       "id": "rutatur-799",
@@ -736,7 +736,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-07T21:03:16.519Z"
+      "updatedAt": "2026-12-15T04:06:28.944Z"
     },
     {
       "id": "rutatur-772",
@@ -815,7 +815,95 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-07T21:03:17.944Z"
+      "updatedAt": "2026-12-15T04:06:30.379Z"
+    },
+    {
+      "id": "rutatur-758",
+      "rutaId": "758",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/termas-de-gravatal-8-dias5-noches-pension-completa-excursion-758",
+      "titulo": "TERMAS DE GRAVATAL (8 Días / 5 Noches) - PENSIÓN COMPLETA",
+      "subtitulo": "8 DÍAS / 5 NOCHES",
+      "duracion": "8 DÍAS / 5 NOCHES",
+      "destino": "TERMAS DE GRAVATAL () - PENSIÓN COMPLETA",
+      "destinoSlug": "gravatal",
+      "pais": "Brasil",
+      "emoji": "♨️",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-09-10_22542374.jpg",
+      "highlights": [
+        "📍 TERMAS DE GRAVATAL"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "23 Enero 2027 - 13:30 Hs.",
+          "gold": true
+        },
+        {
+          "label": "Otras salidas",
+          "value": "23 Enero 2027 - 13:30",
+          "gold": false
+        }
+      ],
+      "salidas": [
+        "23 Enero 2027 - 13:30 Hs.",
+        "23 Enero 2027 - 13:30"
+      ],
+      "itinerario": [
+        {
+          "dia": "DÍA 01",
+          "lugar": "MONTEVIDEO",
+          "detalle": "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "DÍA 02",
+          "lugar": "TERMAS DE GRAVATALLlegada a Termas de Gravatal. (impuesto personal no incluido) Nuestro hotel cuenta con piscinas abiertas y cubiertas, sala de masajes, sauna seca y húmeda y todas las comodidades que harán de nuestra estadía un recuerdo inolvidable. Por la noche Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 03",
+          "lugar": "04 - 05 - 06 TERMAS DE GRAVATALDesayuno Buffet. Dias enteramente libre para actividades personales, realizar algún paseo opcional o disfrutar de las instalaciones de nuestro Hotel. Alojamiento con Pensión Completa.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 07",
+          "lugar": "TERMAS DE GRAVATALDesayuno Buffet. Mañana libre. Almuerzo Buffet. Luego de haber pasado unos días inolvidables, en horario oportuno emprenderemos nuestro viaje de retorno, con servicio abordo, vía Porto Alegre, Pelotas para arribar a…",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 08",
+          "lugar": "MONTEVIDEO¡Llegada en horas de la mañana y",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [
+        {
+          "nombre": "INTERNACIONALTERMAS DE GRAVATAL",
+          "url": "www.hotelinternacionalgravatal.com.br"
+        }
+      ],
+      "precios": {
+        "doble": 999,
+        "promoDoble": 949,
+        "singleLabel": "Habitación Single: +35% adicional",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 949 - COSTO POR PERSONA EN BASE DOBLE: U$S 929 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 869 SINGLE 35 % MAS MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO 469 U$S//PROMO 429 U$S -SINGLE 35 % MAS INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br Casa Central-"
+      },
+      "temporada": "Enero 2027",
+      "notas": [
+        "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+        "MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO 469 U$S//PROMO 429 U$S"
+      ],
+      "updatedAt": "2026-12-15T04:06:31.814Z"
     },
     {
       "id": "rutatur-844",
@@ -872,7 +960,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-07T21:03:19.369Z"
+      "updatedAt": "2026-12-15T04:06:33.242Z"
     },
     {
       "id": "rutatur-841",
@@ -959,7 +1047,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:20.788Z"
+      "updatedAt": "2026-12-15T04:06:34.636Z"
     },
     {
       "id": "rutatur-846",
@@ -1045,7 +1133,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:22.187Z"
+      "updatedAt": "2026-12-15T04:06:36.033Z"
     },
     {
       "id": "rutatur-767",
@@ -1129,7 +1217,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-07T21:03:23.598Z"
+      "updatedAt": "2026-12-15T04:06:37.432Z"
     },
     {
       "id": "rutatur-765",
@@ -1228,7 +1316,7 @@
         "Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos:",
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia) Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-07T21:03:24.986Z"
+      "updatedAt": "2026-12-15T04:06:38.821Z"
     },
     {
       "id": "rutatur-732",
@@ -1328,7 +1416,7 @@
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-07T21:03:26.371Z"
+      "updatedAt": "2026-12-15T04:06:40.201Z"
     },
     {
       "id": "rutatur-743",
@@ -1398,7 +1486,81 @@
         "butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142"
       ],
-      "updatedAt": "2026-12-07T21:03:27.763Z"
+      "updatedAt": "2026-12-15T04:06:41.602Z"
+    },
+    {
+      "id": "rutatur-647",
+      "rutaId": "647",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/termas-de-gravatal-8-dias-excursion-647",
+      "titulo": "TERMAS DE GRAVATAL 8 Días",
+      "subtitulo": "8 DÍAS",
+      "duracion": "8 DÍAS",
+      "destino": "TERMAS DE GRAVATAL",
+      "destinoSlug": "gravatal",
+      "pais": "Brasil",
+      "emoji": "♨️",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-06-03_82781123.jpg",
+      "highlights": [
+        "📍 TERMAS DE GRAVATAL"
+      ],
+      "fechas": [],
+      "salidas": [],
+      "itinerario": [
+        {
+          "dia": "DÍA 01",
+          "lugar": "MONTEVIDEO",
+          "detalle": "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "DÍA 02",
+          "lugar": "TERMAS DE GRAVATALLlegada a Termas de Gravatal. (impuesto personal no incluido) Nuestro hotel cuenta con piscinas abiertas y cubiertas, sala de masajes, sauna seca y húmeda y todas las comodidades que harán de nuestra estadía un recuerdo inolvidable. Por la noche Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 03",
+          "lugar": "04 - 05 - 06 TERMAS DE GRAVATALDesayuno Buffet. Dias enteramente libre para actividades personales, realizar algún paseo opcional o disfrutar de las instalaciones de nuestro Hotel. Alojamiento con Pensión Completa.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 07",
+          "lugar": "TERMAS DE GRAVATALDesayuno Buffet. Mañana libre. Almuerzo Buffet. Luego de haber pasado unos días inolvidables, en horario oportuno emprenderemos nuestro viaje de retorno, con servicio abordo, vía Porto Alegre, Pelotas para arribar a…",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 08",
+          "lugar": "MONTEVIDEO¡Llegada en horas de la mañana y",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [
+        {
+          "nombre": "INTERNACIONALTERMAS DE GRAVATAL",
+          "url": "www.hotelinternacionalgravatal.com.br"
+        }
+      ],
+      "precios": {
+        "doble": 1059,
+        "promoDoble": 988,
+        "singleLabel": "Habitación Single: +35% adicional",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 988. - SINGLE 35 % MAS - MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 479 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 439 INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br **** SEGURO DE ASISTENCIA**** INCLUIDO Sucursal Pocitos-Av. Brasil 3129 – Tel 27098345 098 486 487 — 097 000 063 www."
+      },
+      "temporada": "",
+      "notas": [
+        "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+        "- MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 479 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 439"
+      ],
+      "updatedAt": "2026-12-15T04:06:43.019Z"
     },
     {
       "id": "rutatur-745",
@@ -1443,7 +1605,7 @@
         "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, Merienda, Cena y Desayuno a bordo.Servicio de Open Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "PROMO VALIDA SEÑANDO CON 30% CONTADO HASTA EL 30 DE NOVIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-07T21:03:29.154Z"
+      "updatedAt": "2026-12-15T04:06:44.400Z"
     },
     {
       "id": "rutatur-756",
@@ -1548,7 +1710,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-07T21:03:30.550Z"
+      "updatedAt": "2026-12-15T04:06:45.787Z"
     },
     {
       "id": "rutatur-771",
@@ -1642,7 +1804,7 @@
         "- 1 MENOR DE 06 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 549",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-07T21:03:31.939Z"
+      "updatedAt": "2026-12-15T04:06:47.189Z"
     },
     {
       "id": "rutatur-813",
@@ -1739,7 +1901,97 @@
       },
       "temporada": "Febrero 2027",
       "notas": [],
-      "updatedAt": "2026-12-07T21:03:33.336Z"
+      "updatedAt": "2026-12-15T04:06:48.621Z"
+    },
+    {
+      "id": "rutatur-823",
+      "rutaId": "823",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/termas-romanas-lucas-sugo-6-dias-excursion-823",
+      "titulo": "Termas Romanas - LUCAS SUGO - 6 Días",
+      "subtitulo": "6 DÍAS",
+      "duracion": "6 DÍAS",
+      "destino": "Termas Romanas - LUCAS SUGO",
+      "destinoSlug": "termasromanas",
+      "pais": "Argentina",
+      "emoji": "♨️",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-12-14_69631414.png",
+      "highlights": [
+        "📍 TERMAS ROMANAS"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "28 FEBRERO 2027 – 19:30 Hs.",
+          "gold": true
+        },
+        {
+          "label": "Otras salidas",
+          "value": "por Ruta 5, vía Rivera, rumbo a un inolvidable destino. · 28 Febrero 2027 - 19:3",
+          "gold": false
+        }
+      ],
+      "salidas": [
+        "28 FEBRERO 2027 – 19:30 Hs.",
+        "por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
+        "28 Febrero 2027 - 19:30 Hs"
+      ],
+      "itinerario": [
+        {
+          "dia": "DÍA 01",
+          "lugar": "MONTEVIDEOPartida en horas de la noche desde Montevideo - TERMINAL TRES CRUCES, en modernas unidades semicama equipadas con servicio a bordo, bebidas open bar y guía acompañante durante todo el recorrido. Salida por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
+          "detalle": "",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "DÍA 02",
+          "lugar": "TERMAS ROMANASLlegada en horas de la mañana al Hotel Recanto Business, donde disfrutaremos de un desayuno en el restaurante del hotel y la presentación de sus instalaciones. Al mediodía, almuerzo con una bebida incluida. Luego realizaremos el Check In. Tarde libre para relajarse y aprovechar Termas Romanas, sus propiedades medicinales y curativas ÚNICAS que nos ofrecen sus aguas saladas o de las actividades que ofrece el complejo. Por la noche, cena incluida con una bebida y actividad.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 03",
+          "lugar": "TERMAS ROMANAS",
+          "detalle": "Día completamente libre para disfrutar de las instalaciones del complejo termal, relajarse y aprovechar las actividades del hotel a su propio ritmo. Régimen de pensión completa más bebida por comida, para que vivan una experiencia cómoda y sin preocupaciones.",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 04",
+          "lugar": "TERMAS ROMANAS 03/03",
+          "detalle": "Desayuno Buffet, hoy disfrutaremos de aguas termales, actividades y un SHOW ESPECTACULAR de LUCAS SUGO. Pensión Completa mas bebida por comida para hacerlo unico e inolvidable.",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 05",
+          "lugar": "TERMAS ROMANAS - VALE VENETO",
+          "detalle": "Desayuno Buffet. En horario oportuno visitaremos el Distrito Turístico Vale Veneto. Este pintoresco distrito, con fuerte influencia de la cultura italiana, ofrece un ambiente ideal para un paseo tranquilo y conocer la historia local. Durante el recorrido, visitaremos el Emporio das Olivas, un lugar donde podrás aprender sobre la elaboración del aceite de oliva y degustar productos relacionados, disfrutando de una experiencia auténtica y llena de sabor. Retorno al hotel para seguir disfrutando con Pensión completa más una bebida incluida.",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 06",
+          "lugar": "TERMAS ROMANAS – MONTEVIDEO Desayuno Buffet, en horario oportuno realizaremos check out. despidiéndonos de este encantador lugar. Aún tendremos tiempo libre para disfrutar antes del almuerzo incluido con una bebida por persona. En horario oportuno emprendemos nuestro viaje de retorno vía Rivera, disfrutando del paisaje y los recuerdos compartidos, para arribar en horas de la noche a Montevideo. ¡",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [],
+      "precios": {
+        "doble": 649,
+        "promo": 599,
+        "singleLabel": "Habitación Single: +35% adicional",
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 599*** Single: 35 % MAS RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salida 28 Febrero 2027 - 19:30 Hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+      },
+      "temporada": "Febrero 2027",
+      "notas": [
+        "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 649 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 599"
+      ],
+      "updatedAt": "2026-12-15T04:06:50.007Z"
     },
     {
       "id": "rutatur-842",
@@ -1826,7 +2078,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:34.722Z"
+      "updatedAt": "2026-12-15T04:06:51.391Z"
     },
     {
       "id": "rutatur-747",
@@ -1894,7 +2146,7 @@
       "notas": [
         "COSTO DE PROMO VALIDO SEÑANDO CON 30 % CONTADO HASTA EL 15 DE enero 2027 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-07T21:03:36.109Z"
+      "updatedAt": "2026-12-15T04:06:52.768Z"
     },
     {
       "id": "rutatur-723",
@@ -1962,7 +2214,7 @@
       ],
       "hoteles": [
         {
-          "nombre": "FAZZENDA PARK RESORT 5"
+          "nombre": "FAZZENDA PARK RESORT 5 ALL INCLUSIVE '"
         },
         {
           "nombre": "RESORT FAZZENDA PARK 5",
@@ -1986,7 +2238,7 @@
         "Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "VALOR DE PROMO VALIDO SEÑANDO CON 30 % CONTADO HASTA EL 15 DE NOVIEMBRE 2026. (CUPOS LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-07T21:03:37.496Z"
+      "updatedAt": "2026-12-15T04:06:54.144Z"
     },
     {
       "id": "rutatur-741",
@@ -2050,13 +2302,13 @@
       "notas": [
         "butaca, servicio abordo, ni seguro)",
         "MENORES HASTA 5 AÑOS FREE",
-        "2 FAZZENDA PARK + 3 CAMBORIU Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Copetín, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
+        "2 FAZZENDA PARK RESORT ALL INCLUSIVE + 3 CAMBORIU Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Copetín, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "COSTO DE PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 10 DE DICIEMBRE (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)",
         "HOTELES:RESORT FAZZENDA PARK 5 www.fazzenda.com.br – HABITACION PREMIUMMIRAMAR 4 www.hotelmiramar.com.br - MENORES HASTA 10 AÑOS BONIFICADOS 10%.",
         "- MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-07T21:03:38.880Z"
+      "updatedAt": "2026-12-15T04:06:55.639Z"
     },
     {
       "id": "rutatur-742",
@@ -2162,7 +2414,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "- (menores hasta 4 años): U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-07T21:03:40.268Z"
+      "updatedAt": "2026-12-15T04:06:57.012Z"
     },
     {
       "id": "rutatur-739",
@@ -2220,66 +2472,74 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-07T21:03:41.659Z"
+      "updatedAt": "2026-12-15T04:06:58.381Z"
     },
     {
-      "id": "rutatur-760",
-      "rutaId": "760",
+      "id": "rutatur-775",
+      "rutaId": "775",
       "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/costao-do-santinho-7-dias-turismo-2026-excursion-760",
-      "titulo": "COSTAO DO SANTINHO 7 Días - TURISMO 2026",
-      "subtitulo": "7 DÍAS",
-      "duracion": "7 DÍAS",
-      "destino": "COSTAO DO SANTINHO- TURISMO 2026",
-      "destinoSlug": "florianopolis",
+      "sourceUrl": "https://www.rutatur.com/termas-de-gravatal-8-dias-turismo-2027-excursion-775",
+      "titulo": "TERMAS DE GRAVATAL 8 Días - TURISMO 2027",
+      "subtitulo": "8 DÍAS",
+      "duracion": "8 DÍAS",
+      "destino": "TERMAS DE GRAVATAL- TURISMO 2027",
+      "destinoSlug": "gravatal",
       "pais": "Brasil",
-      "emoji": "🏖️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-16_81429336.png",
+      "emoji": "♨️",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-01-26_3571879.png",
       "highlights": [
-        "📍 FLORIANOPOLIS - COSTAO DO SANTINHO - DOMINGO 21/03",
-        "📍 COSTAO DO SANTINHO - JUEVES 25/03"
+        "📍 TERMAS DE GRAVATAL - DOMINGO 21/03",
+        "📍 04-05-06 TERMAS DE GRAVATAL - LUNES 22/03, MARTES 23/03, MIERCOLES 24/03, JUEVES 25/03",
+        "📍 TERMAS DE GRAVATAL - VIERNES 26/03"
       ],
       "fechas": [
         {
           "label": "Salida",
-          "value": "20 DE MARZO 2027 - HORA 13:00hs",
+          "value": "TURISMO 2027 - 20 DE MARZO - 13:30 Hs",
           "gold": true
         },
         {
           "label": "Otras salidas",
-          "value": "- 20 Marzo 2027 - 13:00",
+          "value": "- 20 de Marzo - 13:30hs",
           "gold": false
         }
       ],
       "salidas": [
-        "20 DE MARZO 2027 - HORA 13:00hs",
-        "- 20 Marzo 2027 - 13:00"
+        "TURISMO 2027 - 20 DE MARZO - 13:30 Hs",
+        "- 20 de Marzo - 13:30hs"
       ],
       "itinerario": [
         {
           "dia": "DÍA 01",
-          "lugar": "MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-          "detalle": "",
+          "lugar": "MONTEVIDEO - SABADO 20/03",
+          "detalle": "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
           "first": true,
           "last": false
         },
         {
           "dia": "DÍA 02",
-          "lugar": "FLORIANOPOLIS - COSTAO DO SANTINHO - DOMINGO 21/03Arribo a Florianópolis, Capital del Estado de Santa Catarina; Traslado hacia Playa do Santinho; para alojarnos en COSTAO DO SANTINHO 5*****. Check Inn hora 15.00. Resto del día libre para disfrutar de las múltiples opciones de placer que nos brinda el complejo; gimnasio, clases de baile, fiestas temáticas, canchas de tenis, golf, futbol, piscinas cubiertas y al aire libre, climatizadas y jacuzzis, senderos ecológicos etc.ALL INCLUSIVE a partir de las 15 hs, día de llegada y hasta hora de Check out 11.00 día de salida.",
-          "detalle": "Días- 03 - 04 - 05 - COSTAO DO SANTINHO - LUNES 22/03, MARTES 23/03, MIERCOLES 24/03Días libres con ALL INCLUSIVE",
+          "lugar": "TERMAS DE GRAVATAL - DOMINGO 21/03Llegada a Termas de Gravatal. (impuesto personal no incluido) Nuestro hotel cuenta con piscinas abiertas y cubiertas, sala de masajes, sauna seca y húmeda y todas las comodidades que harán de nuestra estadía un recuerdo inolvidable. Por la noche Cena Buffet.",
+          "detalle": "",
           "first": false,
           "last": false
         },
         {
-          "dia": "DÍA 06",
-          "lugar": "COSTAO DO SANTINHO - JUEVES 25/03ALL INCLUSIVE hasta hora de Check Out hora 11:00. En horario oportuno emprendemos nuestro viaje de retorno con servicio abordo incluido vía Porto Alegre, Pelotas, Chuy para arribar a...",
+          "dia": "DÍA 03",
+          "lugar": "04-05-06 TERMAS DE GRAVATAL - LUNES 22/03, MARTES 23/03, MIERCOLES 24/03, JUEVES 25/03Desayuno Buffet. Dias enteramente libre para actividades personales, realizar algún paseo opcional o disfrutar de las instalaciones de nuestro Hotel. Alojamiento con Pensión Completa.",
           "detalle": "",
           "first": false,
           "last": false
         },
         {
           "dia": "DÍA 07",
-          "lugar": "MONTEVIDEO - VIENRES 26/03Llegada a nuestra ciudad y",
+          "lugar": "TERMAS DE GRAVATAL - VIERNES 26/03Desayuno Buffet. Mañana libre. Almuerzo Buffet. Luego de haber pasado unos días inolvidables, en horario oportuno emprenderemos nuestro viaje de retorno, con servicio abordo, vía Porto Alegre, Pelotas para arribar a…",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 08",
+          "lugar": "MONTEVIDEO - SABADO 27/03¡Llegada en horas de la mañana y",
           "detalle": "",
           "first": false,
           "last": true
@@ -2287,27 +2547,82 @@
       ],
       "hoteles": [
         {
-          "nombre": "ALL INCLUSIVE - TURISMO 2027",
-          "ciudad": "COSTAO DO SANTINHO*****7 DIAS"
+          "nombre": "INTERNACIONALTERMAS DE GRAVATAL",
+          "url": "www.hotelinternacionalgravatal.com.br"
         }
       ],
       "precios": {
-        "doble": 1129,
-        "promoDoble": 1049,
-        "menorGratis": "Menores hasta 3 años: invitado",
-        "promoTexto": "PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 DE DICIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES) ALOJAMIENTO EN LAS VILAS: 1- VALOR POR PERSONA EN BASE DOBLE HAB. LUXO U$S 1129 // PROMO U$S 1049 MENORES DE 4 A 11 AÑOS, ACOMPAÑADOS POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 799 // PROMO U$S 699 Menores hasta 3 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia) Solo asiento: U$S 299 - Incluye, butaca, servicio abordo y seguro de asistencia Av. Brasil 3129 2902 4142 - 098 486 487 2709 8345 - 097 000 063 Montevideo - Uruguay www."
+        "doble": 879,
+        "promoDoble": 749,
+        "singleLabel": "Habitación Single: +35% adicional",
+        "promoTexto": "PROMO U$S 749 - SINGLE 35 % MAS MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 539 INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br Sucursal Pocitos-Av. Brasil 3129–Tel 27098345 –Montevideo- Uruguay www."
       },
       "temporada": "Marzo 2027",
       "notas": [
-        "butaca ni seguro de asistencia)",
-        "Menores hasta 3 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO",
-        "Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y",
-        "COSTO DE PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 30 DE DICIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)",
-        "MENORES DE 4 A 11 AÑOS, ACOMPAÑADOS POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 799 // PROMO U$S 699",
-        "Menores hasta 3 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
-        "Solo asiento: U$S 299 - Incluye, butaca, servicio abordo y seguro de asistencia"
+        "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+        "PRECIO DE PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 20 DE FEBRERO 2027 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLE CON OTRAS PROMOCIONES)",
+        "MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 539"
       ],
-      "updatedAt": "2026-12-07T21:03:43.045Z"
+      "updatedAt": "2026-12-15T04:06:59.754Z"
+    },
+    {
+      "id": "rutatur-760",
+      "rutaId": "760",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/costao-do-santinho-7-dias-turismo-2027-excursion-760",
+      "titulo": "COSTAO DO SANTINHO (7 Días) TURISMO 2027",
+      "subtitulo": "7 DÍAS / 4 NOCHES",
+      "duracion": "7 DÍAS / 4 NOCHES",
+      "destino": "COSTAO DO SANTINHO () TURISMO 2027",
+      "destinoSlug": "florianopolis",
+      "pais": "Brasil",
+      "emoji": "🏖️",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-10-16_81429336.png",
+      "highlights": [
+        "📍 Sábado 20/03/2027 | Montevideo",
+        "📍 Domingo 21/03/2027 | Florianópolis - Costao do Santinho -",
+        "📍 Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h).",
+        "📍 Viernes 26/03/2027 | Montevideo - Llegada a Montevideo"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "Día 01 – Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad",
+          "gold": true
+        },
+        {
+          "label": "Otras salidas",
+          "value": "a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayun",
+          "gold": false
+        }
+      ],
+      "salidas": [
+        "Día 01 – Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayuno y open-bar a bordo vía Rocha, Chuy, Pelotas y Porto Alegre.Día 02 – Domingo 21/03/2027 | Florianópolis - Costao do Santinho - Arribo y traslado a Playa del Santinho. Check-in a las 15:00 hs con inicio del All Inclusive. Tarde libre para disfrutar del complejo.Días 03, 04 y 05 – Lunes 22/03 al Miércoles 24/03/2027 - Costao do Santinho: Tres días completos libres con All Inclusive para disfrutar de la playa, piscinas, gastronomía y actividades del resort.Día 06 – Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h). En horario oportuno emprendemos el regreso con servicio a bordo incluido vía Porto Alegre, Pelotas y Chuy.Día 07 – Viernes 26/03/2027 | Montevideo - Llegada a Montevideo y ¡hasta la próxima excursión!",
+        "a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayun",
+        "- 20 Marzo 2027 - 13:00"
+      ],
+      "itinerario": [
+        {
+          "dia": "DÍA 01",
+          "lugar": "Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayuno y open-bar a bordo vía Rocha, Chuy, Pelotas y Porto Alegre.Día 02 – Domingo 21/03/2027 | Florianópolis - Costao do Santinho - Arribo y traslado a Playa del Santinho. Check-in a las 15:00 hs con inicio del All Inclusive. Tarde libre para disfrutar del complejo.Días 03, 04 y 05 – Lunes 22/03 al Miércoles 24/03/2027 - Costao do Santinho: Tres días completos libres con All Inclusive para disfrutar de la playa, piscinas, gastronomía y actividades del resort.Día 06 – Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h). En horario oportuno emprendemos el regreso con servicio a bordo incluido vía Porto Alegre, Pelotas y Chuy.Día 07 – Viernes 26/03/2027 | Montevideo - Llegada a Montevideo y ¡",
+          "detalle": "",
+          "first": true,
+          "last": true
+        }
+      ],
+      "hoteles": [],
+      "precios": {
+        "doble": 1.129,
+        "promoDoble": 1.049,
+        "single": 799,
+        "butaca": 299,
+        "promoTexto": "Promo: U$S 1.049 . Single agregar 35%.* Menores de 4 a 11 años (con 2 adultos en la misma hab): U$S 799 - Promo: U$S 699 * Menores hasta 3 años (máx. 1 por hab. con 2 adultos) - Sin cargo (sin butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299***PROMO VÁLIDA SEÑANDO CON EL 30% CONTADO HASTA EL 30/12/2026, (Cupos promocionales limitados · No acumulable con otras promociones) * Asegurá tu lugar hoy con precio promocional: WhatsApp: 098 486 487 | Teléfono: 2709 8345 Itinerario: Salida: Día 01 – Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayuno y open-bar a bordo vía Rocha, Chuy, Pelotas y Porto Alegre.Día 02 – Domingo 21/03/2027 | Florianópolis - Costao do Santinho - Arribo y traslado a Playa del Santinho. Check-in a las 15:00 hs con inicio del All Inclusive. Tarde libre para disfrutar del complejo.Días 03, 04 y 05 – Lunes 22/03 al Miércoles 24/03/2027 - Costao do Santinho: Tres días completos libres con All Inclusive para disfrutar de la playa, piscinas, gastronomía y actividades del resort.Día 06 – Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h). En horario oportuno emprendemos el regreso con servicio a bordo incluido vía Porto Alegre, Pelotas y Chuy.Día 07 – Viernes 26/03/2027 | Montevideo - Llegada a Montevideo y ¡hasta la próxima excursión! Salida - 20 Marzo 2027 - 13:00 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+      },
+      "temporada": "",
+      "notas": [
+        "butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299PROMO VÁLIDA SE"
+      ],
+      "updatedAt": "2026-12-15T04:07:01.191Z"
     },
     {
       "id": "rutatur-746",
@@ -2360,7 +2675,7 @@
         "Valor de la Excursión por persona, con Media Pensión y paseos, para alojamiento en habitación Doble o Triple Luxo: U$S 849 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 799Single: 35 % MAS",
         "Valor por persona, con Media Pensión y SIN PASEOS, para alojamiento en habitación Doble o Triple Luxo: U$S 809 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 759Single: 35 % MAS"
       ],
-      "updatedAt": "2026-12-07T21:03:44.433Z"
+      "updatedAt": "2026-12-15T04:07:02.570Z"
     },
     {
       "id": "rutatur-783",
@@ -2464,7 +2779,7 @@
         "MENORES HASTA 6 AÑOS - U$S 299",
         "MENORES DE 7 HASTA 12 AÑOS - U$S 429"
       ],
-      "updatedAt": "2026-12-07T21:03:45.822Z"
+      "updatedAt": "2026-12-15T04:07:03.959Z"
     },
     {
       "id": "rutatur-735",
@@ -2541,7 +2856,7 @@
         "Valor de promo valido señando con 30 % contado hasta el 30 de Noviembre 2026(cupos de promo limitados, no acumulables con otras promociones)",
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-07T21:03:47.214Z"
+      "updatedAt": "2026-12-15T04:07:05.373Z"
     },
     {
       "id": "rutatur-838",
@@ -2620,7 +2935,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-07T21:03:48.598Z"
+      "updatedAt": "2026-12-15T04:07:06.774Z"
     },
     {
       "id": "rutatur-807",
@@ -2710,7 +3025,7 @@
         "- 1 MENOR HASTA 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-07T21:03:49.984Z"
+      "updatedAt": "2026-12-15T04:07:08.192Z"
     },
     {
       "id": "rutatur-840",
@@ -2827,7 +3142,7 @@
         "MENORES HASTA 4 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:51.368Z"
+      "updatedAt": "2026-12-15T04:07:09.641Z"
     },
     {
       "id": "rutatur-843",
@@ -2914,7 +3229,114 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-07T21:03:52.752Z"
+      "updatedAt": "2026-12-15T04:07:11.072Z"
+    },
+    {
+      "id": "rutatur-848",
+      "rutaId": "848",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/casarao-do-valecamboriu-8-dias-turismo-27-excursion-848",
+      "titulo": "CASARAO DO VALE + CAMBORIU - 8 Días - TURISMO 27",
+      "subtitulo": "8 DÍAS / 3 NOCHES",
+      "duracion": "8 DÍAS / 3 NOCHES",
+      "destino": "CASARAO DO VALE + CAMBORIU- TURISMO 27",
+      "destinoSlug": "camboriu",
+      "pais": "Brasil",
+      "emoji": "🎡",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-12-08_5792554.png",
+      "highlights": [
+        "📍 Día 01 | Montevideo – Casarao do Vale:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+        "📍 Día 02 | Llegada a Casarao do Vale:Llegada y check-in en nuestro encantador hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+        "📍 Día 05 | Casarao do Vale - Camboriú:Desayuno buffet, Almuerzo incluido, en horario oportuno ya con nuestros equipajes, emprenderemos viaje hacia Balneario Camboriú, ciudad de ensueño conocida por sus hermosas playas y altos edificios. Por la noche traslado al Cristo Luz con ingreso incluido donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
+        "📍 Día 06 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet.",
+        "📍 Día 07 | Camboriú:Desayuno Buffet, En horario oportuno ya con nuestros equipajes, emprendemos el viaje de regreso a Uruguay con servicio a bordo, vía Porto Alegre y Pelotas...",
+        "📍 Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "Salida: 20 de Marzo de 2027 – 13:30 hs",
+          "gold": true
+        },
+        {
+          "label": "Otras salidas",
+          "value": "20 de Marzo 2027 - 13:30 hs",
+          "gold": false
+        }
+      ],
+      "salidas": [
+        "Salida: 20 de Marzo de 2027 – 13:30 hs",
+        "20 de Marzo 2027 - 13:30 hs"
+      ],
+      "itinerario": [
+        {
+          "dia": "Día 01 | Montevideo – Casarao do Vale:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+          "lugar": "Día 01 | Montevideo – Casarao do Vale:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+          "detalle": "",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "Día 02 | Llegada a Casarao do Vale:Llegada y check-in en nuestro encantador hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+          "lugar": "Día 02 | Llegada a Casarao do Vale:Llegada y check-in en nuestro encantador hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+          "detalle": "Días 03 y 04 | Casarao do Vale:Desayuno Buffet. Días completamente libres para disfrutar al máximo de su régimen de pensión completa y de una fascinante selección de más de 50 actividades recreativas en plena naturaleza, entre las que destacan sus relajantes piscinas climatizadas, el jacuzzi, las emocionantes cabalgatas, los divertidos paseos en tractor y los paseos en bote a pedal por el apacible lago.",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "Día 05 | Casarao do Vale - Camboriú:Desayuno buffet, Almuerzo incluido, en horario oportuno ya con nuestros equipajes, emprenderemos viaje hacia Balneario Camboriú, ciudad de ensueño conocida por sus hermosas playas y altos edificios. Por la noche traslado al Cristo Luz con ingreso incluido donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
+          "lugar": "Día 05 | Casarao do Vale - Camboriú:Desayuno buffet, Almuerzo incluido, en horario oportuno ya con nuestros equipajes, emprenderemos viaje hacia Balneario Camboriú, ciudad de ensueño conocida por sus hermosas playas y altos edificios. Por la noche traslado al Cristo Luz con ingreso incluido donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "Día 06 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet.",
+          "lugar": "Día 06 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "Día 07 | Camboriú:Desayuno Buffet, En horario oportuno ya con nuestros equipajes, emprendemos el viaje de regreso a Uruguay con servicio a bordo, vía Porto Alegre y Pelotas...",
+          "lugar": "Día 07 | Camboriú:Desayuno Buffet, En horario oportuno ya con nuestros equipajes, emprendemos el viaje de regreso a Uruguay con servicio a bordo, vía Porto Alegre y Pelotas...",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!",
+          "lugar": "Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [
+        {
+          "nombre": "3 Noches Casarao do Vale (Pensión Completa) -",
+          "ciudad": "Alojamiento",
+          "url": "www.casaraodovale.com.br"
+        },
+        {
+          "nombre": "2 Noches en Baln. Camboriú (Media Pensión) -",
+          "url": "www.hotelmiramar.com.br"
+        }
+      ],
+      "precios": {
+        "doble": 299,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 738Habitación Single: + 35% * MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - Montevideo Teléfono: 2709 8345WhatsApp: 098 486 487 // 097 000 063 Web: www."
+      },
+      "temporada": "Marzo 2027",
+      "notas": [
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "TARIFAS POR PERSONA:Habitación Doble / Triple : US$ 798 | PROMO PAGO CONTADO: US$ 738Habitación Single: + 35%",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
+      ],
+      "updatedAt": "2026-12-15T04:07:12.457Z"
     },
     {
       "id": "rutatur-757",
@@ -3000,7 +3422,198 @@
         "-- Menores hasta 7 años, máximo 1 por habitación acompañado de 2 adultos: VALOR U$S 299",
         "(INCLUYE servicio a bordo, butaca y seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-07T21:03:54.137Z"
+      "updatedAt": "2026-12-15T04:07:13.846Z"
+    },
+    {
+      "id": "rutatur-849",
+      "rutaId": "849",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/camboriucasarao-do-vale-8-dias-excursion-849",
+      "titulo": "CAMBORIU + CASARAO DO VALE - 8 DIAS",
+      "subtitulo": "8 DÍAS / 2 NOCHES",
+      "duracion": "8 DÍAS / 2 NOCHES",
+      "destino": "CAMBORIU + CASARAO DO VALE - 8 DIAS",
+      "destinoSlug": "camboriu",
+      "pais": "Brasil",
+      "emoji": "🎡",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-12-08_57897498.png",
+      "highlights": [
+        "📍 Día 01 | Montevideo – Camboriú:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+        "📍 Día 02 | Llegada a Camboriú:Arribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría con baño privado, impuestos incluidos. Resto del día libre. Por la noche Cena Buffet. Día 03 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet. Día 04 | Camboriú - Casarao do Vale:Desayuno buffet, en horario oportuno ya con nuestros equipajes, continuaremos nuestro viaje hacia la encantadora Casarao do Vale, Llegada y check-in en nuestro hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+        "📍 Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "Salida: 03 de ABRIL de 2027 – 13:30 hs",
+          "gold": true
+        },
+        {
+          "label": "Otras salidas",
+          "value": "Sabado 03 Abril 2027 - 13:30hs",
+          "gold": false
+        }
+      ],
+      "salidas": [
+        "Salida: 03 de ABRIL de 2027 – 13:30 hs",
+        "Sabado 03 Abril 2027 - 13:30hs"
+      ],
+      "itinerario": [
+        {
+          "dia": "Día 01 | Montevideo – Camboriú:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+          "lugar": "Día 01 | Montevideo – Camboriú:Partida en modernas unidades Semi Cama con servicio a bordo completo. Recorrido por Rocha, Chuy, Pelotas y Porto Alegre...",
+          "detalle": "",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "Día 02 | Llegada a Camboriú:Arribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría con baño privado, impuestos incluidos. Resto del día libre. Por la noche Cena Buffet. Día 03 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet. Día 04 | Camboriú - Casarao do Vale:Desayuno buffet, en horario oportuno ya con nuestros equipajes, continuaremos nuestro viaje hacia la encantadora Casarao do Vale, Llegada y check-in en nuestro hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+          "lugar": "Día 02 | Llegada a Camboriú:Arribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría con baño privado, impuestos incluidos. Resto del día libre. Por la noche Cena Buffet. Día 03 | Camboriú – Playa de Laranjeiras:Desayuno Buffet, En horario oportuno nos dirigimos a la Terminal del Parque Unipraias. Desde allí nos trasladaremos a la hermosa Playa de Laranjeiras donde dispondremos de tiempo libre para disfrutar de sus cristalinas aguas. El Teleférico a través de sus estaciones nos permitirá recorrer la Mata Atlántica y tener las vistas más bonitas de la región. Por la tarde luego de un increíble dia de playa, conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Almuerzo o Cena Buffet. Día 04 | Camboriú - Casarao do Vale:Desayuno buffet, en horario oportuno ya con nuestros equipajes, continuaremos nuestro viaje hacia la encantadora Casarao do Vale, Llegada y check-in en nuestro hotel ubicado en el corazón del Valle Europeo, en el estado de Santa Catarina. Disfrutaremos rodeados de paisajes inigualables, deleitándonos por la tarde con un tradicional y exquisito café colonial, para culminar el día de la mejor manera con una exquisita cena buffet, donde los sabores caseros y regionales se convierten en el broche de oro perfecto para la noche.",
+          "detalle": "Días 05 y 06 | Casarao do Vale:Desayuno Buffet. Días completamente libres para disfrutar al máximo de su régimen de pensión completa y de una fascinante selección de más de 50 actividades recreativas en plena naturaleza, entre las que destacan sus relajantes piscinas climatizadas, el jacuzzi, las emocionantes cabalgatas, los divertidos paseos en tractor y los paseos en bote a pedal por el apacible lago. Día 07 | Casarao do Vale:Desayuno Buffet, En horario oportuno ya con nuestros equipajes, emprendemos el viaje de regreso a Uruguay con servicio a bordo, vía Porto Alegre y Pelotas...",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!",
+          "lugar": "Día 08 | Montevideo:Arribo en horas de la mañana. ¡Fin de nuestros servicios y hasta la próxima excursión!",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [
+        {
+          "nombre": "2 Noches en Baln. Camboriú (Media Pensión) -",
+          "url": "www.hotelmiramar.com.br"
+        },
+        {
+          "nombre": "3 Noches Casarao do Vale (Pensión Completa) -",
+          "url": "www.casaraodovale.com.br"
+        }
+      ],
+      "precios": {
+        "doble": 299,
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO PAGO CONTADO: US$ 738Habitación Single: + 35% * MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro). - Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo). INFORMACIÓN Y RESERVASDirección: Av. Brasil 3129 - Montevideo Teléfono: 2709 8345WhatsApp: 098 486 487 // 097 000 063 Web: www."
+      },
+      "temporada": "Abril 2027",
+      "notas": [
+        "butaca, servicio abordo, ni seguro).",
+        "MENORES HASTA 5 AÑOS FREE",
+        "TARIFAS POR PERSONA:Habitación Doble / Triple : US$ 798 | PROMO PAGO CONTADO: US$ 738Habitación Single: + 35%",
+        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
+        "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
+      ],
+      "updatedAt": "2026-12-15T04:07:15.239Z"
+    },
+    {
+      "id": "rutatur-850",
+      "rutaId": "850",
+      "operador": "rutatur",
+      "sourceUrl": "https://www.rutatur.com/camboriu-8-dias-excursion-850",
+      "titulo": "CAMBORIÚ 8 Días",
+      "subtitulo": "8 DÍAS / 5 NOCHES",
+      "duracion": "8 DÍAS / 5 NOCHES",
+      "destino": "CAMBORIÚ",
+      "destinoSlug": "camboriu",
+      "pais": "Brasil",
+      "emoji": "🎡",
+      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-12-08_5788240.png",
+      "highlights": [
+        "📍 CAMBORIU"
+      ],
+      "fechas": [
+        {
+          "label": "Salida",
+          "value": "- SABADOS DE ABRIL - 13:30hs",
+          "gold": true
+        }
+      ],
+      "salidas": [
+        "- SABADOS DE ABRIL - 13:30hs"
+      ],
+      "itinerario": [
+        {
+          "dia": "DÍA 01",
+          "lugar": "MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con servicio abordo Merienda, Cena y Desayuno. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+          "detalle": "",
+          "first": true,
+          "last": false
+        },
+        {
+          "dia": "DÍA 02",
+          "lugar": "CAMBORIUArribo al principal balneario del Estado de Santa Catarina. Alojamiento en hotel de categoría con baño privado, impuestos incluidos. Resto del día libre. Por la noche Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 03",
+          "lugar": "CAMBORIU – PLAYA DE LARANJEIRASDesayuno Buffet. En horario oportuno nos dirigimos a la Terminal del Parque Unipraias para vivir una experiencia inolvidable: recorreremos en TELEFERICO las distintas estaciones atravesando la exuberante Mata Atlántica, disfrutando de las vistas panorámicas más espectaculares de toda la región. Descenderemos en la encantadora Playa de Laranjeiras, una bahía de aguas cristalinas y calmas, ideal para relajarse y nadar. Tendrás tiempo libre para disfrutar del mar y saborear un exquisito Almuerzo INCLUIDO frente a la playa, por la tarde regresamos al hotel, Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 04",
+          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno conoceremos la Súper Rueda Gigante (INGRESO INCLUIDO), de 82 metros de altura, permitirá ver en 360 grados la mata atlántica, el mar y el borde de una de las playas más famosas de Brasil. Cena Buffet. Por la noche traslado al Cristo Luz (INGRESO INCLUIDO) donde disfrutaremos de una hermosa vista nocturna con Camboriu a nuestros pies.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 05",
+          "lugar": "CAMBORIU – ITAPEMA",
+          "detalle": "Desayuno Buffet. Hoy conoceremos Itapema, una ciudad que se destaca por sus hermosas playas, modernas edificaciones y paisajes naturales, donde el verde de la Mata Atlántica se encuentra con el azul del océano. Tendrás tiempo libre para recorrer su avenida principal, pasear a tu ritmo y disfrutar de sus playas. Almuerzo incluido, en horario oportuno regresamos al hotel para disfrutar de una espectacular Cena Buffet.",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 06",
+          "lugar": "CAMBORIU – BETO CARRERO WORLDDesayuno Buffet. Día libre para actividades personales o traslado al mayor Parque de Diversiones de América del Sur – Beto Carrero World – (Ingreso No incluido) para así disfrutar de sus maravillosas atracciones y pasar un día inolvidable. Retorno al hotel. Cena Buffet.",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 07",
+          "lugar": "CAMBORIUDesayuno Buffet. En horario oportuno ya con nuestros equipajes emprenderemos nuestro viaje de retorno con Almuerzo en Restaurante, Merienda y Desayuno abordo, vía Porto Alegre, Pelotas, Chuy para arribar a...",
+          "detalle": "",
+          "first": false,
+          "last": false
+        },
+        {
+          "dia": "DÍA 08",
+          "lugar": "MONTEVIDEO¡Llegada a nuestra ciudad y",
+          "detalle": "",
+          "first": false,
+          "last": true
+        }
+      ],
+      "hoteles": [
+        {
+          "nombre": "MIRAMAR 4",
+          "url": "www.hotelmiramar.com.br"
+        }
+      ],
+      "precios": {
+        "doble": 689,
+        "promo": 629,
+        "singleLabel": "Habitación Single: +35% adicional",
+        "menorGratis": "Menores hasta 5 años: invitado",
+        "promoTexto": "PROMO U$S 629 HABITACION SINGLE 35 % MAS - MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro) - Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo) (CONSULTAR POR MENOR DE HASTA 10 AÑOS ACOMPAÑADO DE 2 ADULTOS EN LA MISMA HABITACIÓN) RUTATUR INTERNACIONAL: Pocitos: Av. Brasil, 3129 (entre Rambla y Juan Benito Blanco)☎️2709 8345 - 097 000 063 ☎️2902 4142 - 098 486 487 Salida - SABADOS DE ABRIL - 13:30hs BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+      },
+      "temporada": "Abril",
+      "notas": [
+        "butaca, servicio abordo, ni seguro)",
+        "MENORES HASTA 5 AÑOS FREE",
+        "Día 01 – MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, con servicio abordo Merienda, Cena y Desayuno. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
+        "Costo de promo valido señando con 30 % contado hasta el 31 de Octubre 2026(cupos de promo limitados, no acumulables con otras promociones)",
+        "- MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
+        "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)",
+        "(CONSULTAR POR MENOR DE HASTA 10 AÑOS ACOMPAÑADO DE 2 ADULTOS EN LA MISMA HABITACIÓN)"
+      ],
+      "updatedAt": "2026-12-15T04:07:16.638Z"
     },
     {
       "id": "rutatur-815",
@@ -3057,7 +3670,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-07T21:03:55.525Z"
+      "updatedAt": "2026-12-15T04:07:18.031Z"
     },
     {
       "id": "rutatur-749",
@@ -3154,7 +3767,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple - U$S 749 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 699"
       ],
-      "updatedAt": "2026-12-07T21:03:56.923Z"
+      "updatedAt": "2026-12-15T04:07:19.439Z"
     },
     {
       "id": "rutatur-847",
@@ -3249,7 +3862,7 @@
         "- 1 MENOR DE 06 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 549",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-07T21:03:58.316Z"
+      "updatedAt": "2026-12-15T04:07:20.835Z"
     },
     {
       "id": "rutatur-845",
@@ -3306,7 +3919,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-07T21:03:59.706Z"
+      "updatedAt": "2026-12-15T04:07:22.220Z"
     },
     {
       "id": "rutatur-750",
@@ -3402,7 +4015,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple U$S 749 // PROMO PAGO CONTADO O TRANSFERENENCIA U$S 699"
       ],
-      "updatedAt": "2026-12-07T21:04:01.100Z"
+      "updatedAt": "2026-12-15T04:07:23.602Z"
     },
     {
       "id": "rutatur-571",
@@ -3499,7 +4112,7 @@
         "-COSTO MENORES DE 6 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 PERSONAS EN LA MISMA HABITACION: U$S 529 //PROMO U$S 479",
         "-MENORES HASTA 5 AÑOS FREE, ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION. - COSTO DE LA BUTACA: 229 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-07T21:04:02.496Z"
+      "updatedAt": "2026-12-15T04:07:25.015Z"
     }
   ]
 }
