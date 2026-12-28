@@ -1,41 +1,7 @@
 {
   "operador": "Mtur Viajes",
-  "updatedAt": "2026-12-15T03:15:25.462Z",
+  "updatedAt": "2026-12-28T17:31:05.712Z",
   "programas": [
-    {
-      "id": "mtur-2",
-      "mturId": "2",
-      "operador": "mtur",
-      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/817/termas-romanas",
-      "titulo": "TERMAS ROMANAS",
-      "subtitulo": "Consultar",
-      "duracion": "Consultar",
-      "destino": "TERMAS ROMANAS",
-      "destinoSlug": "termas",
-      "pais": "Brasil",
-      "emoji": "♨️",
-      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
-      "visitando": "",
-      "highlights": [],
-      "temporada": "",
-      "fechas": [
-        {
-          "label": "Salidas",
-          "value": "15/12/2026",
-          "gold": true
-        }
-      ],
-      "incluye": [],
-      "noIncluye": "",
-      "hoteles": [],
-      "fechasSalida": [
-        "15/12/2026"
-      ],
-      "precios": {},
-      "pdfItinerario": "",
-      "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:31.647Z"
-    },
     {
       "id": "mtur-2",
       "mturId": "2",
@@ -68,7 +34,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:33.519Z"
+      "updatedAt": "2026-12-28T17:31:10.948Z"
     },
     {
       "id": "mtur-2",
@@ -102,7 +68,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:35.402Z"
+      "updatedAt": "2026-12-28T17:31:12.822Z"
     },
     {
       "id": "mtur-2",
@@ -136,41 +102,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:37.340Z"
-    },
-    {
-      "id": "mtur-2",
-      "mturId": "2",
-      "operador": "mtur",
-      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/824/termas-romanas-navidad-2026",
-      "titulo": "TERMAS ROMANAS - NAVIDAD 2026",
-      "subtitulo": "Consultar",
-      "duracion": "Consultar",
-      "destino": "TERMAS ROMANAS - NAVIDAD 2026",
-      "destinoSlug": "termas",
-      "pais": "Brasil",
-      "emoji": "♨️",
-      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
-      "visitando": "",
-      "highlights": [],
-      "temporada": "",
-      "fechas": [
-        {
-          "label": "Salidas",
-          "value": "22/12/2026",
-          "gold": true
-        }
-      ],
-      "incluye": [],
-      "noIncluye": "",
-      "hoteles": [],
-      "fechasSalida": [
-        "22/12/2026"
-      ],
-      "precios": {},
-      "pdfItinerario": "",
-      "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:39.615Z"
+      "updatedAt": "2026-12-28T17:31:14.740Z"
     },
     {
       "id": "mtur-2",
@@ -208,7 +140,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:41.638Z"
+      "updatedAt": "2026-12-28T17:31:16.802Z"
     },
     {
       "id": "mtur-2",
@@ -244,7 +176,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:43.787Z"
+      "updatedAt": "2026-12-28T17:31:18.985Z"
     },
     {
       "id": "mtur-2",
@@ -282,7 +214,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:45.816Z"
+      "updatedAt": "2026-12-28T17:31:21.048Z"
     },
     {
       "id": "mtur-2",
@@ -318,7 +250,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:47.832Z"
+      "updatedAt": "2026-12-28T17:31:22.551Z"
     },
     {
       "id": "mtur-2",
@@ -354,7 +286,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:49.841Z"
+      "updatedAt": "2026-12-28T17:31:24.033Z"
     },
     {
       "id": "mtur-2",
@@ -390,7 +322,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:51.846Z"
+      "updatedAt": "2026-12-28T17:31:26.051Z"
     },
     {
       "id": "mtur-2",
@@ -428,7 +360,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:53.900Z"
+      "updatedAt": "2026-12-28T17:31:28.096Z"
     },
     {
       "id": "mtur-2",
@@ -449,7 +381,7 @@
       "fechas": [
         {
           "label": "Salidas",
-          "value": "04/01/2027  ·  11/01/2027  ·  18/01/2027  ·  25/01/2027  ·  01/02/2027",
+          "value": "04/01/2027  ·  11/01/2027  ·  18/01/2027  ·  01/02/2027  ·  09/02/2027",
           "gold": true
         }
       ],
@@ -460,8 +392,8 @@
         "04/01/2027",
         "11/01/2027",
         "18/01/2027",
-        "25/01/2027",
         "01/02/2027",
+        "09/02/2027",
         "15/02/2027",
         "22/02/2027",
         "01/03/2027",
@@ -472,7 +404,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:55.891Z"
+      "updatedAt": "2026-12-28T17:31:30.157Z"
     },
     {
       "id": "mtur-2",
@@ -506,7 +438,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:57.917Z"
+      "updatedAt": "2026-12-28T17:31:32.183Z"
     },
     {
       "id": "mtur-2",
@@ -532,7 +464,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:15:59.944Z"
+      "updatedAt": "2026-12-28T17:31:34.304Z"
     },
     {
       "id": "mtur-2",
@@ -566,7 +498,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:02.303Z"
+      "updatedAt": "2026-12-28T17:31:36.174Z"
     },
     {
       "id": "mtur-2",
@@ -600,7 +532,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:04.453Z"
+      "updatedAt": "2026-12-28T17:31:38.165Z"
     },
     {
       "id": "mtur-2",
@@ -634,7 +566,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:06.350Z"
+      "updatedAt": "2026-12-28T17:31:40.041Z"
     },
     {
       "id": "mtur-2",
@@ -668,7 +600,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:08.479Z"
+      "updatedAt": "2026-12-28T17:31:42.189Z"
     },
     {
       "id": "mtur-2",
@@ -702,7 +634,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:10.493Z"
+      "updatedAt": "2026-12-28T17:31:44.206Z"
     },
     {
       "id": "mtur-2",
@@ -736,7 +668,41 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:12.505Z"
+      "updatedAt": "2026-12-28T17:31:46.211Z"
+    },
+    {
+      "id": "mtur-2",
+      "mturId": "2",
+      "operador": "mtur",
+      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/818/cataratas-turismo-7-dias",
+      "titulo": "CATARATAS TURISMO 7 DIAS",
+      "subtitulo": "Consultar",
+      "duracion": "Consultar",
+      "destino": "CATARATAS TURISMO 7 DIAS",
+      "destinoSlug": "cataratas",
+      "pais": "Cataratas",
+      "emoji": "🌊",
+      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
+      "visitando": "",
+      "highlights": [],
+      "temporada": "",
+      "fechas": [
+        {
+          "label": "Salidas",
+          "value": "20/03/2027",
+          "gold": true
+        }
+      ],
+      "incluye": [],
+      "noIncluye": "",
+      "hoteles": [],
+      "fechasSalida": [
+        "20/03/2027"
+      ],
+      "precios": {},
+      "pdfItinerario": "",
+      "observaciones": "",
+      "updatedAt": "2026-12-28T17:31:48.205Z"
     },
     {
       "id": "mtur-2",
@@ -754,15 +720,24 @@
       "visitando": "",
       "highlights": [],
       "temporada": "",
-      "fechas": [],
+      "fechas": [
+        {
+          "label": "Salidas",
+          "value": "19/03/2027  ·  24/03/2027",
+          "gold": true
+        }
+      ],
       "incluye": [],
       "noIncluye": "",
       "hoteles": [],
-      "fechasSalida": [],
+      "fechasSalida": [
+        "19/03/2027",
+        "24/03/2027"
+      ],
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:14.753Z"
+      "updatedAt": "2026-12-28T17:31:50.305Z"
     },
     {
       "id": "mtur-2",
@@ -780,15 +755,23 @@
       "visitando": "",
       "highlights": [],
       "temporada": "",
-      "fechas": [],
+      "fechas": [
+        {
+          "label": "Salidas",
+          "value": "21/03/2027",
+          "gold": true
+        }
+      ],
       "incluye": [],
       "noIncluye": "",
       "hoteles": [],
-      "fechasSalida": [],
+      "fechasSalida": [
+        "21/03/2027"
+      ],
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:16.993Z"
+      "updatedAt": "2026-12-28T17:31:52.204Z"
     },
     {
       "id": "mtur-2",
@@ -806,107 +789,23 @@
       "visitando": "",
       "highlights": [],
       "temporada": "",
-      "fechas": [],
-      "incluye": [],
-      "noIncluye": "",
-      "hoteles": [],
-      "fechasSalida": [],
-      "precios": {},
-      "pdfItinerario": "",
-      "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:19.230Z"
-    },
-    {
-      "id": "mtur-2",
-      "mturId": "2",
-      "operador": "mtur",
-      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/764/sur-de-chile-s-m-de-los-andes-bariloche-12-dias",
-      "titulo": "SUR DE CHILE / S. M. DE LOS ANDES / BARILOCHE 12 DÍAS",
-      "subtitulo": "Consultar",
-      "duracion": "Consultar",
-      "destino": "SUR DE CHILE / S. M. DE LOS ANDES / BARILOCHE 12 DÍAS",
-      "destinoSlug": "bariloche",
-      "pais": "Argentina",
-      "emoji": "🏔️",
-      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
-      "visitando": "",
-      "highlights": [],
-      "temporada": "",
-      "fechas": [],
-      "incluye": [],
-      "noIncluye": "",
-      "hoteles": [],
-      "fechasSalida": [],
-      "precios": {},
-      "pdfItinerario": "",
-      "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:21.462Z"
-    },
-    {
-      "id": "mtur-2",
-      "mturId": "2",
-      "operador": "mtur",
-      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/781/cataratas-6-dias-temporada-baja-2027",
-      "titulo": "CATARATAS - 6 DIAS - temporada baja 2027",
-      "subtitulo": "Consultar · baja 2027",
-      "duracion": "Consultar",
-      "destino": "CATARATAS - 6 DIAS - temporada baja 2027",
-      "destinoSlug": "cataratas",
-      "pais": "Cataratas",
-      "emoji": "🌊",
-      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
-      "visitando": "",
-      "highlights": [],
-      "temporada": "baja 2027",
       "fechas": [
         {
           "label": "Salidas",
-          "value": "03/05/2027  ·  10/05/2027  ·  17/05/2027  ·  25/05/2027  ·  31/05/2027",
+          "value": "20/03/2027",
           "gold": true
-        },
-        {
-          "label": "Temporada",
-          "value": "baja 2027",
-          "gold": false
         }
       ],
       "incluye": [],
       "noIncluye": "",
       "hoteles": [],
       "fechasSalida": [
-        "03/05/2027",
-        "10/05/2027",
-        "17/05/2027",
-        "25/05/2027",
-        "31/05/2027",
-        "07/06/2027",
-        "14/06/2027",
-        "21/06/2027",
-        "19/07/2027",
-        "26/07/2027",
-        "02/08/2027",
-        "09/08/2027",
-        "21/08/2027",
-        "30/08/2027",
-        "06/09/2027",
-        "13/09/2027",
-        "27/09/2027",
-        "04/10/2027",
-        "11/10/2027",
-        "18/10/2027",
-        "25/10/2027",
-        "01/11/2027",
-        "08/11/2027",
-        "15/11/2027",
-        "22/11/2027",
-        "29/11/2027",
-        "06/12/2027",
-        "13/12/2027"
+        "20/03/2027"
       ],
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:23.702Z"
+      "updatedAt": "2026-12-28T17:31:54.065Z"
     },
     {
       "id": "mtur-2",
@@ -945,7 +844,77 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:25.563Z"
+      "updatedAt": "2026-12-28T17:31:55.946Z"
+    },
+    {
+      "id": "mtur-2",
+      "mturId": "2",
+      "operador": "mtur",
+      "sourceUrl": "https://www.mturviajes.com.uy/paquetes/2/781/cataratas-6-dias-temporada-baja-2027",
+      "titulo": "CATARATAS - 6 DIAS - temporada baja 2027",
+      "subtitulo": "Consultar · baja 2027",
+      "duracion": "Consultar",
+      "destino": "CATARATAS - 6 DIAS - temporada baja 2027",
+      "destinoSlug": "cataratas",
+      "pais": "Cataratas",
+      "emoji": "🌊",
+      "imagen": "https://mturviajes.nyc3.cdn.digitaloceanspaces.com/Imagenes/Logos/logo.svg",
+      "visitando": "",
+      "highlights": [],
+      "temporada": "baja 2027",
+      "fechas": [
+        {
+          "label": "Salidas",
+          "value": "05/04/2027  ·  12/04/2027  ·  19/04/2027  ·  26/04/2027  ·  03/05/2027",
+          "gold": true
+        },
+        {
+          "label": "Temporada",
+          "value": "baja 2027",
+          "gold": false
+        }
+      ],
+      "incluye": [],
+      "noIncluye": "",
+      "hoteles": [],
+      "fechasSalida": [
+        "05/04/2027",
+        "12/04/2027",
+        "19/04/2027",
+        "26/04/2027",
+        "03/05/2027",
+        "10/05/2027",
+        "17/05/2027",
+        "24/05/2027",
+        "31/05/2027",
+        "07/06/2027",
+        "14/06/2027",
+        "21/06/2027",
+        "19/07/2027",
+        "26/07/2027",
+        "02/08/2027",
+        "09/08/2027",
+        "21/08/2027",
+        "30/08/2027",
+        "06/09/2027",
+        "13/09/2027",
+        "27/09/2027",
+        "04/10/2027",
+        "11/10/2027",
+        "18/10/2027",
+        "25/10/2027",
+        "01/11/2027",
+        "08/11/2027",
+        "15/11/2027",
+        "22/11/2027",
+        "29/11/2027",
+        "06/12/2027",
+        "13/12/2027"
+      ],
+      "precios": {},
+      "pdfItinerario": "",
+      "observaciones": "",
+      "updatedAt": "2026-12-28T17:31:58.090Z"
     },
     {
       "id": "mtur-2",
@@ -980,7 +949,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:27.435Z"
+      "updatedAt": "2026-12-28T17:31:59.950Z"
     },
     {
       "id": "mtur-2",
@@ -1018,7 +987,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:29.297Z"
+      "updatedAt": "2026-12-28T17:32:01.846Z"
     },
     {
       "id": "mtur-2",
@@ -1064,7 +1033,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:31.580Z"
+      "updatedAt": "2026-12-28T17:32:04.119Z"
     },
     {
       "id": "mtur-2",
@@ -1098,7 +1067,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:33.835Z"
+      "updatedAt": "2026-12-28T17:32:06.409Z"
     },
     {
       "id": "mtur-2",
@@ -1133,7 +1102,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:35.689Z"
+      "updatedAt": "2026-12-28T17:32:08.300Z"
     },
     {
       "id": "mtur-2",
@@ -1174,7 +1143,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:37.672Z"
+      "updatedAt": "2026-12-28T17:32:10.312Z"
     },
     {
       "id": "mtur-10",
@@ -1200,7 +1169,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:39.813Z"
+      "updatedAt": "2026-12-28T17:32:12.456Z"
     },
     {
       "id": "mtur-10",
@@ -1226,7 +1195,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:41.944Z"
+      "updatedAt": "2026-12-28T17:32:14.604Z"
     },
     {
       "id": "mtur-10",
@@ -1252,7 +1221,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:44.078Z"
+      "updatedAt": "2026-12-28T17:32:16.755Z"
     },
     {
       "id": "mtur-10",
@@ -1278,7 +1247,7 @@
       "precios": {},
       "pdfItinerario": "",
       "observaciones": "",
-      "updatedAt": "2026-12-15T03:16:46.210Z"
+      "updatedAt": "2026-12-28T17:32:18.771Z"
     }
   ]
 }
