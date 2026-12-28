@@ -1,6 +1,6 @@
 {
   "operador": "Rutatur",
-  "updatedAt": "2026-12-21T17:19:10.862Z",
+  "updatedAt": "2026-12-28T18:14:56.334Z",
   "programas": [
     {
       "id": "rutatur-830",
@@ -106,7 +106,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "- Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-21T17:18:03.907Z"
+      "updatedAt": "2026-12-28T18:13:56.996Z"
     },
     {
       "id": "rutatur-833",
@@ -191,7 +191,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-21T17:18:05.349Z"
+      "updatedAt": "2026-12-28T18:13:58.351Z"
     },
     {
       "id": "rutatur-728",
@@ -243,7 +243,7 @@
         "butaca, servicio a bordo ni seguro).Costo butaca: USD 299 (incluye seguro y servicio a bordo).RUTATUR INTERNACIONALPocitos: Av",
         "Menores hasta 5 años: FREE"
       ],
-      "updatedAt": "2026-12-21T17:18:06.760Z"
+      "updatedAt": "2026-12-28T18:13:59.709Z"
     },
     {
       "id": "rutatur-729",
@@ -352,7 +352,7 @@
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)",
         "(CONSULTAR POR MENOR DE HASTA 10 AÑOS ACOMPAÑADO DE 2 ADULTOS EN LA MISMA HABITACIÓN)"
       ],
-      "updatedAt": "2026-12-21T17:18:08.186Z"
+      "updatedAt": "2026-12-28T18:14:01.063Z"
     },
     {
       "id": "rutatur-744",
@@ -394,7 +394,7 @@
       },
       "temporada": "",
       "notas": [],
-      "updatedAt": "2026-12-21T17:18:09.597Z"
+      "updatedAt": "2026-12-28T18:14:02.409Z"
     },
     {
       "id": "rutatur-755",
@@ -499,7 +499,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-21T17:18:11.025Z"
+      "updatedAt": "2026-12-28T18:14:03.760Z"
     },
     {
       "id": "rutatur-827",
@@ -638,7 +638,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 599 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:12.422Z"
+      "updatedAt": "2026-12-28T18:14:05.109Z"
     },
     {
       "id": "rutatur-799",
@@ -736,174 +736,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-21T17:18:13.905Z"
-    },
-    {
-      "id": "rutatur-772",
-      "rutaId": "772",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/termas-romanas-6-dias-excursion-772",
-      "titulo": "TERMAS ROMANAS 6 Días",
-      "subtitulo": "6 DÍAS",
-      "duracion": "6 DÍAS",
-      "destino": "TERMAS ROMANAS",
-      "destinoSlug": "termasromanas",
-      "pais": "Argentina",
-      "emoji": "♨️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2026-01-21_20493404.png",
-      "highlights": [
-        "📍 TERMAS ROMANAS"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "Programada: 19 de Enero 2027 – 19:30 Hs. · 19 de Enero 2027 - 19:30",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
-        "Programada: 19 de Enero 2027 – 19:30 Hs.",
-        "19 de Enero 2027 - 19:30"
-      ],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEOPartida en horas de la noche desde Montevideo - Terminal Tres Cruces, en modernas unidades semicama equipadas con servicio a bordo, bebidas open bar y guía acompañante durante todo el recorrido. Salida por Ruta 5, vía Rivera, rumbo a un inolvidable destino.",
-          "detalle": "",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "TERMAS ROMANASLlegada en horas de la mañana al Hotel Recanto Business, donde disfrutaremos de un desayuno en el restaurante del hotel y la presentación de sus instalaciones. Al mediodía, almuerzo con una bebida incluida. Luego realizaremos el Check In. Tarde libre para relajarse y aprovechar Termas Romanas, sus propiedades medicinales y curativas ÚNICAS que nos ofrecen sus aguas saladas o de las actividades que ofrece el complejo. Por la noche, cena incluida con una bebida y actividad.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03",
-          "lugar": "TERMAS ROMANAS - VALE VENETO",
-          "detalle": "Desayuno buffet, mañana libre, Almuerzo Buffet incluido más una bebida, en horario oportuno visitaremos el Distrito Turístico Vale Veneto. Este pintoresco distrito, con fuerte influencia de la cultura italiana, ofrece un ambiente ideal para un paseo tranquilo y conocer la historia local. Durante el recorrido, visitaremos el Emporio das Olivas, un lugar donde podrás aprender sobre la elaboración del aceite de oliva y degustar productos relacionados, disfrutando de una experiencia auténtica y llena de sabor. Retorno al hotel para seguir disfrutando con Pensión completa más una bebida incluida. DÍAS 04 y 05 – TERMAS ROMANASDías completamente libre para disfrutar de las instalaciones del complejo termal, relajarse y aprovechar las actividades del hotel a su propio ritmo. Régimen de pensión completa más bebida por comida, para que vivan una experiencia cómoda y sin preocupaciones.",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 06",
-          "lugar": "TERMAS ROMANAS – MONTEVIDEODesayuno Buffet, en horario oportuno realizaremos check out. despidiéndonos de este encantador lugar. Aún tendremos tiempo libre para disfrutar antes del almuerzo incluido con una bebida por persona. En horario oportuno emprendemos nuestro viaje de retorno vía Rivera, disfrutando del paisaje y los recuerdos compartidos, para arribar en horas de la noche a Montevideo. ¡",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [],
-      "precios": {
-        "doble": 519,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "menorGratis": "Menores hasta 5 años: invitado"
-      },
-      "temporada": "",
-      "notas": [
-        "butaca, servicio abordo, ni seguro).",
-        "MENORES HASTA 5 AÑOS FREE",
-        "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
-        "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
-        "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
-      ],
-      "updatedAt": "2026-12-21T17:18:15.334Z"
-    },
-    {
-      "id": "rutatur-758",
-      "rutaId": "758",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/termas-de-gravatal-8-dias5-noches-pension-completa-excursion-758",
-      "titulo": "TERMAS DE GRAVATAL (8 Días / 5 Noches) - PENSIÓN COMPLETA",
-      "subtitulo": "8 DÍAS / 5 NOCHES",
-      "duracion": "8 DÍAS / 5 NOCHES",
-      "destino": "TERMAS DE GRAVATAL () - PENSIÓN COMPLETA",
-      "destinoSlug": "gravatal",
-      "pais": "Brasil",
-      "emoji": "♨️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-09-10_22542374.jpg",
-      "highlights": [
-        "📍 TERMAS DE GRAVATAL"
-      ],
-      "fechas": [
-        {
-          "label": "Salida",
-          "value": "23 Enero 2027 - 13:30 Hs.",
-          "gold": true
-        },
-        {
-          "label": "Otras salidas",
-          "value": "23 Enero 2027 - 13:30",
-          "gold": false
-        }
-      ],
-      "salidas": [
-        "23 Enero 2027 - 13:30 Hs.",
-        "23 Enero 2027 - 13:30"
-      ],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEO",
-          "detalle": "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "TERMAS DE GRAVATALLlegada a Termas de Gravatal. (impuesto personal no incluido) Nuestro hotel cuenta con piscinas abiertas y cubiertas, sala de masajes, sauna seca y húmeda y todas las comodidades que harán de nuestra estadía un recuerdo inolvidable. Por la noche Cena Buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03",
-          "lugar": "04 - 05 - 06 TERMAS DE GRAVATALDesayuno Buffet. Dias enteramente libre para actividades personales, realizar algún paseo opcional o disfrutar de las instalaciones de nuestro Hotel. Alojamiento con Pensión Completa.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 07",
-          "lugar": "TERMAS DE GRAVATALDesayuno Buffet. Mañana libre. Almuerzo Buffet. Luego de haber pasado unos días inolvidables, en horario oportuno emprenderemos nuestro viaje de retorno, con servicio abordo, vía Porto Alegre, Pelotas para arribar a…",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 08",
-          "lugar": "MONTEVIDEO¡Llegada en horas de la mañana y",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [
-        {
-          "nombre": "INTERNACIONALTERMAS DE GRAVATAL",
-          "url": "www.hotelinternacionalgravatal.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 999,
-        "promoDoble": 949,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 949 - COSTO POR PERSONA EN BASE DOBLE: U$S 929 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 869 SINGLE 35 % MAS MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO 469 U$S//PROMO 429 U$S -SINGLE 35 % MAS INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br Casa Central-"
-      },
-      "temporada": "Enero 2027",
-      "notas": [
-        "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
-        "MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO 469 U$S//PROMO 429 U$S"
-      ],
-      "updatedAt": "2026-12-21T17:18:16.757Z"
+      "updatedAt": "2026-12-28T18:14:06.455Z"
     },
     {
       "id": "rutatur-844",
@@ -960,7 +793,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-21T17:18:18.238Z"
+      "updatedAt": "2026-12-28T18:14:07.799Z"
     },
     {
       "id": "rutatur-841",
@@ -1047,7 +880,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:19.704Z"
+      "updatedAt": "2026-12-28T18:14:09.145Z"
     },
     {
       "id": "rutatur-846",
@@ -1133,7 +966,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:21.154Z"
+      "updatedAt": "2026-12-28T18:14:10.491Z"
     },
     {
       "id": "rutatur-767",
@@ -1217,7 +1050,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-21T17:18:22.554Z"
+      "updatedAt": "2026-12-28T18:14:11.864Z"
     },
     {
       "id": "rutatur-765",
@@ -1316,7 +1149,7 @@
         "Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos:",
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia) Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-21T17:18:24.029Z"
+      "updatedAt": "2026-12-28T18:14:13.249Z"
     },
     {
       "id": "rutatur-732",
@@ -1416,7 +1249,7 @@
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-21T17:18:25.480Z"
+      "updatedAt": "2026-12-28T18:14:14.601Z"
     },
     {
       "id": "rutatur-743",
@@ -1486,81 +1319,7 @@
         "butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142",
         "-Solo asiento, (menores hasta 4 años): U$S 259- Incluye, butaca, servicio abordo y seguro de asistencia. SEGURO DE ASISTENCIA  INCLUIDOAv. Brasil 3129 – 2709 8345 - 2902 4142"
       ],
-      "updatedAt": "2026-12-21T17:18:26.912Z"
-    },
-    {
-      "id": "rutatur-647",
-      "rutaId": "647",
-      "operador": "rutatur",
-      "sourceUrl": "https://www.rutatur.com/termas-de-gravatal-8-dias-excursion-647",
-      "titulo": "TERMAS DE GRAVATAL 8 Días",
-      "subtitulo": "8 DÍAS",
-      "duracion": "8 DÍAS",
-      "destino": "TERMAS DE GRAVATAL",
-      "destinoSlug": "gravatal",
-      "pais": "Brasil",
-      "emoji": "♨️",
-      "imagen": "https://www.rutatur.com/usr/data/excursiones/image/source/2025-06-03_82781123.jpg",
-      "highlights": [
-        "📍 TERMAS DE GRAVATAL"
-      ],
-      "fechas": [],
-      "salidas": [],
-      "itinerario": [
-        {
-          "dia": "DÍA 01",
-          "lugar": "MONTEVIDEO",
-          "detalle": "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
-          "first": true,
-          "last": false
-        },
-        {
-          "dia": "DÍA 02",
-          "lugar": "TERMAS DE GRAVATALLlegada a Termas de Gravatal. (impuesto personal no incluido) Nuestro hotel cuenta con piscinas abiertas y cubiertas, sala de masajes, sauna seca y húmeda y todas las comodidades que harán de nuestra estadía un recuerdo inolvidable. Por la noche Cena Buffet.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 03",
-          "lugar": "04 - 05 - 06 TERMAS DE GRAVATALDesayuno Buffet. Dias enteramente libre para actividades personales, realizar algún paseo opcional o disfrutar de las instalaciones de nuestro Hotel. Alojamiento con Pensión Completa.",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 07",
-          "lugar": "TERMAS DE GRAVATALDesayuno Buffet. Mañana libre. Almuerzo Buffet. Luego de haber pasado unos días inolvidables, en horario oportuno emprenderemos nuestro viaje de retorno, con servicio abordo, vía Porto Alegre, Pelotas para arribar a…",
-          "detalle": "",
-          "first": false,
-          "last": false
-        },
-        {
-          "dia": "DÍA 08",
-          "lugar": "MONTEVIDEO¡Llegada en horas de la mañana y",
-          "detalle": "",
-          "first": false,
-          "last": true
-        }
-      ],
-      "hoteles": [
-        {
-          "nombre": "INTERNACIONALTERMAS DE GRAVATAL",
-          "url": "www.hotelinternacionalgravatal.com.br"
-        }
-      ],
-      "precios": {
-        "doble": 1059,
-        "promoDoble": 988,
-        "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA U$S 988. - SINGLE 35 % MAS - MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 479 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 439 INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br **** SEGURO DE ASISTENCIA**** INCLUIDO Sucursal Pocitos-Av. Brasil 3129 – Tel 27098345 098 486 487 — 097 000 063 www."
-      },
-      "temporada": "",
-      "notas": [
-        "Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
-        "- MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 479 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 439"
-      ],
-      "updatedAt": "2026-12-21T17:18:28.356Z"
+      "updatedAt": "2026-12-28T18:14:15.950Z"
     },
     {
       "id": "rutatur-745",
@@ -1605,7 +1364,7 @@
         "Día 01: MONTEVIDEOPartida en modernas unidades equipadas con asientos “Semi Cama”, Merienda, Cena y Desayuno a bordo.Servicio de Open Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "PROMO VALIDA SEÑANDO CON 30% CONTADO HASTA EL 30 DE NOVIEMBRE 2026 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-21T17:18:29.798Z"
+      "updatedAt": "2026-12-28T18:14:17.302Z"
     },
     {
       "id": "rutatur-756",
@@ -1710,7 +1469,7 @@
         "-Menores hasta 4 años, máx 1 por habitación acompañado de 2 adultos: SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia).-Seguro obligatorio costo 30 U$S",
         "-Solo asiento: U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-21T17:18:31.234Z"
+      "updatedAt": "2026-12-28T18:14:18.647Z"
     },
     {
       "id": "rutatur-771",
@@ -1804,7 +1563,7 @@
         "- 1 MENOR DE 06 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 549",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-21T17:18:32.645Z"
+      "updatedAt": "2026-12-28T18:14:19.991Z"
     },
     {
       "id": "rutatur-813",
@@ -1901,7 +1660,7 @@
       },
       "temporada": "Febrero 2027",
       "notas": [],
-      "updatedAt": "2026-12-21T17:18:34.043Z"
+      "updatedAt": "2026-12-28T18:14:21.336Z"
     },
     {
       "id": "rutatur-823",
@@ -1991,7 +1750,7 @@
       "notas": [
         "Valor de la Excursión por persona en habitación Doble o Triple Luxo: U$S 649 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 599"
       ],
-      "updatedAt": "2026-12-21T17:18:35.477Z"
+      "updatedAt": "2026-12-28T18:14:22.681Z"
     },
     {
       "id": "rutatur-842",
@@ -2078,7 +1837,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:36.944Z"
+      "updatedAt": "2026-12-28T18:14:24.029Z"
     },
     {
       "id": "rutatur-747",
@@ -2146,7 +1905,7 @@
       "notas": [
         "COSTO DE PROMO VALIDO SEÑANDO CON 30 % CONTADO HASTA EL 15 DE enero 2027 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-21T17:18:38.370Z"
+      "updatedAt": "2026-12-28T18:14:25.374Z"
     },
     {
       "id": "rutatur-723",
@@ -2238,7 +1997,7 @@
         "Día 01 – MONTEVIDEO - SABADO 20/03Partida en modernas unidades equipadas con asientos “Semi Cama”, con Merienda, Cena y Desayuno a bordo. Servicio de Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y...",
         "VALOR DE PROMO VALIDO SEÑANDO CON 30 % CONTADO HASTA EL 15 DE NOVIEMBRE 2026. (CUPOS LIMITADOS, NO ACUMULABLES CON OTRAS PROMOCIONES)"
       ],
-      "updatedAt": "2026-12-21T17:18:39.781Z"
+      "updatedAt": "2026-12-28T18:14:26.718Z"
     },
     {
       "id": "rutatur-741",
@@ -2308,7 +2067,7 @@
         "- MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)",
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-21T17:18:41.194Z"
+      "updatedAt": "2026-12-28T18:14:28.063Z"
     },
     {
       "id": "rutatur-742",
@@ -2414,7 +2173,7 @@
         "butaca, servicio abordo y seguro de asistencia.",
         "- (menores hasta 4 años): U$S 259 - Incluye, butaca, servicio abordo y seguro de asistencia."
       ],
-      "updatedAt": "2026-12-21T17:18:42.604Z"
+      "updatedAt": "2026-12-28T18:14:29.404Z"
     },
     {
       "id": "rutatur-739",
@@ -2472,7 +2231,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-21T17:18:44.012Z"
+      "updatedAt": "2026-12-28T18:14:30.743Z"
     },
     {
       "id": "rutatur-775",
@@ -2552,10 +2311,10 @@
         }
       ],
       "precios": {
-        "doble": 879,
-        "promoDoble": 749,
+        "doble": 969,
+        "promoDoble": 885,
         "singleLabel": "Habitación Single: +35% adicional",
-        "promoTexto": "PROMO U$S 749 - SINGLE 35 % MAS MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 539 INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br Sucursal Pocitos-Av. Brasil 3129–Tel 27098345 –Montevideo- Uruguay www."
+        "promoTexto": "PROMO U$S 885 - SINGLE 35 % MAS MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 539 INTERNACIONAL****TERMAS DE GRAVATALwww.hotelinternacionalgravatal.com.br Sucursal Pocitos-Av. Brasil 3129–Tel 27098345 –Montevideo- Uruguay www."
       },
       "temporada": "Marzo 2027",
       "notas": [
@@ -2563,7 +2322,7 @@
         "PRECIO DE PROMO VALIDO SEÑANDO CON 30% CONTADO HASTA EL 20 DE FEBRERO 2027 (CUPOS DE PROMO LIMITADOS, NO ACUMULABLE CON OTRAS PROMOCIONES)",
         "MENORES DE 5 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION COSTO U$S 539"
       ],
-      "updatedAt": "2026-12-21T17:18:45.435Z"
+      "updatedAt": "2026-12-28T18:14:32.082Z"
     },
     {
       "id": "rutatur-760",
@@ -2612,17 +2371,19 @@
       ],
       "hoteles": [],
       "precios": {
-        "doble": 1.129,
-        "promoDoble": 1.049,
+        "doble": 1259,
+        "promoDoble": 1.129,
         "single": 799,
         "butaca": 299,
-        "promoTexto": "Promo: U$S 1.049 . Single agregar 35%.* Menores de 4 a 11 años (con 2 adultos en la misma hab): U$S 799 - Promo: U$S 699 * Menores hasta 3 años (máx. 1 por hab. con 2 adultos) - Sin cargo (sin butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299***PROMO VÁLIDA SEÑANDO CON EL 30% CONTADO HASTA EL 30/12/2026, (Cupos promocionales limitados · No acumulable con otras promociones) * Asegurá tu lugar hoy con precio promocional: WhatsApp: 098 486 487 | Teléfono: 2709 8345 Itinerario: Salida: Día 01 – Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayuno y open-bar a bordo vía Rocha, Chuy, Pelotas y Porto Alegre.Día 02 – Domingo 21/03/2027 | Florianópolis - Costao do Santinho - Arribo y traslado a Playa del Santinho. Check-in a las 15:00 hs con inicio del All Inclusive. Tarde libre para disfrutar del complejo.Días 03, 04 y 05 – Lunes 22/03 al Miércoles 24/03/2027 - Costao do Santinho: Tres días completos libres con All Inclusive para disfrutar de la playa, piscinas, gastronomía y actividades del resort.Día 06 – Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h). En horario oportuno emprendemos el regreso con servicio a bordo incluido vía Porto Alegre, Pelotas y Chuy.Día 07 – Viernes 26/03/2027 | Montevideo - Llegada a Montevideo y ¡hasta la próxima excursión! Salida - 20 Marzo 2027 - 13:00 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
+        "promoTexto": "PROMO PAGO CONTADO O TRANSFERENCIA)***. * Single agregar 35%.* Menores de 4 a 11 años (con 2 adultos en la misma hab): U$S 799 * Menores hasta 3 años (máx. 1 por hab. con 2 adultos) - Sin cargo (sin butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299* Asegurá tu lugar hoy: WhatsApp: 098 486 487 | Teléfono: 2709 8345 Itinerario: Salida: Día 01 – Sábado 20/03/2027 | Montevideo - En rutaSalida a las 13:00 hs en unidad Semi Cama con guía acompañante, merienda, cena, desayuno y open-bar a bordo vía Rocha, Chuy, Pelotas y Porto Alegre.Día 02 – Domingo 21/03/2027 | Florianópolis - Costao do Santinho - Arribo y traslado a Playa del Santinho. Check-in a las 15:00 hs con inicio del All Inclusive. Tarde libre para disfrutar del complejo.Días 03, 04 y 05 – Lunes 22/03 al Miércoles 24/03/2027 - Costao do Santinho: Tres días completos libres con All Inclusive para disfrutar de la playa, piscinas, gastronomía y actividades del resort.Día 06 – Jueves 25/03/2027 | Costao do Santinho - Regreso (Check-out 11h). En horario oportuno emprendemos el regreso con servicio a bordo incluido vía Porto Alegre, Pelotas y Chuy.Día 07 – Viernes 26/03/2027 | Montevideo - Llegada a Montevideo y ¡hasta la próxima excursión! Salida - 20 Marzo 2027 - 13:00 BRASIL Nuestros Servicios Contacto Av. Brasil 3129 2902 4142 / 2709 8345 Por Excursiones: pocitos@"
       },
       "temporada": "",
       "notas": [
-        "butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299PROMO VÁLIDA SE"
+        "butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299 Asegurá tu lugar",
+        "Single agregar 35%. Menores de 4 a 11 años (con 2 adultos en la misma hab): U$S 799",
+        "Menores hasta 3 años (máx. 1 por hab. con 2 adultos) - Sin cargo (sin butaca, servicio a bordo ni seguro), Solo asiento (butaca, servicio a bordo y seguro de asistencia): U$S 299 Asegurá tu lugar hoy: WhatsApp: 098 486 487 | Teléfono: 2709 8345"
       ],
-      "updatedAt": "2026-12-21T17:18:46.860Z"
+      "updatedAt": "2026-12-28T18:14:33.428Z"
     },
     {
       "id": "rutatur-746",
@@ -2675,7 +2436,7 @@
         "Valor de la Excursión por persona, con Media Pensión y paseos, para alojamiento en habitación Doble o Triple Luxo: U$S 849 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 799Single: 35 % MAS",
         "Valor por persona, con Media Pensión y SIN PASEOS, para alojamiento en habitación Doble o Triple Luxo: U$S 809 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 759Single: 35 % MAS"
       ],
-      "updatedAt": "2026-12-21T17:18:48.266Z"
+      "updatedAt": "2026-12-28T18:14:34.778Z"
     },
     {
       "id": "rutatur-783",
@@ -2779,7 +2540,7 @@
         "MENORES HASTA 6 AÑOS - U$S 299",
         "MENORES DE 7 HASTA 12 AÑOS - U$S 429"
       ],
-      "updatedAt": "2026-12-21T17:18:49.674Z"
+      "updatedAt": "2026-12-28T18:14:36.129Z"
     },
     {
       "id": "rutatur-735",
@@ -2856,7 +2617,7 @@
         "Valor de promo valido señando con 30 % contado hasta el 30 de Noviembre 2026(cupos de promo limitados, no acumulables con otras promociones)",
         "-MENORES HASTA 5 AÑOS FREE -Acompañados mínimo por 2 adultos en la misma habitación. (No le corresponde, butaca, servicio abordo, ni seguro)-Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)"
       ],
-      "updatedAt": "2026-12-21T17:18:51.079Z"
+      "updatedAt": "2026-12-28T18:14:37.478Z"
     },
     {
       "id": "rutatur-838",
@@ -2935,7 +2696,7 @@
         "- Costo de la butaca U$S 199 (Incluye seguro y servicio a bordo).",
         "MENORES HASTA de 6 a 10 AÑOS U$S 399 - Acompañados mínimo por 2 adultos en la misma habitación."
       ],
-      "updatedAt": "2026-12-21T17:18:52.485Z"
+      "updatedAt": "2026-12-28T18:14:38.819Z"
     },
     {
       "id": "rutatur-807",
@@ -3012,7 +2773,10 @@
           "url": "www.parkhoteltermasmachadinho.com.br"
         },
         {
-          "nombre": "- 1 MENOR HASTA 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO"
+          "nombre": "- 1 MENOR HASTA 5 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO"
+        },
+        {
+          "nombre": "- 1 MENOR DE 5 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 529"
         }
       ],
       "precios": {
@@ -3022,10 +2786,11 @@
       "notas": [
         "COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)",
         "Dia 01 – MONTEVIDEO Partida en modernas unidades de última generación equipadas con asientos “Semi Cama”, servicio a bordo, Merienda, Cena y Desayuno, Open-Bar y guía acompañante durante todo el recorrido por Rocha, Chuy, Pelotas, Porto Alegre y…",
-        "- 1 MENOR HASTA 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO",
-        "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
+        "- 1 MENOR HASTA 5 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION ES NUESTO INVITADO",
+        "- 1 MENOR DE 5 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 529",
+        "- COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-21T17:18:53.905Z"
+      "updatedAt": "2026-12-28T18:14:40.160Z"
     },
     {
       "id": "rutatur-840",
@@ -3142,7 +2907,7 @@
         "MENORES HASTA 4 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:55.298Z"
+      "updatedAt": "2026-12-28T18:14:41.511Z"
     },
     {
       "id": "rutatur-843",
@@ -3229,7 +2994,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 259 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:56.692Z"
+      "updatedAt": "2026-12-28T18:14:42.854Z"
     },
     {
       "id": "rutatur-848",
@@ -3336,7 +3101,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:18:58.103Z"
+      "updatedAt": "2026-12-28T18:14:44.199Z"
     },
     {
       "id": "rutatur-757",
@@ -3422,7 +3187,7 @@
         "-- Menores hasta 7 años, máximo 1 por habitación acompañado de 2 adultos: VALOR U$S 299",
         "(INCLUYE servicio a bordo, butaca y seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-21T17:18:59.532Z"
+      "updatedAt": "2026-12-28T18:14:45.545Z"
     },
     {
       "id": "rutatur-849",
@@ -3504,7 +3269,7 @@
         "MENORES HASTA 5 AÑOS FREE - Acompañados mínimo por 2 adultos en la misma habitación.(No le corresponde, butaca, servicio abordo, ni seguro).",
         "- Costo de la butaca U$S 299 (Incluye seguro y servicio a bordo)."
       ],
-      "updatedAt": "2026-12-21T17:19:00.934Z"
+      "updatedAt": "2026-12-28T18:14:46.888Z"
     },
     {
       "id": "rutatur-850",
@@ -3613,7 +3378,7 @@
         "- Costo de la butaca 299 U$S (Incluye seguro y servicio a bordo)",
         "(CONSULTAR POR MENOR DE HASTA 10 AÑOS ACOMPAÑADO DE 2 ADULTOS EN LA MISMA HABITACIÓN)"
       ],
-      "updatedAt": "2026-12-21T17:19:02.336Z"
+      "updatedAt": "2026-12-28T18:14:48.235Z"
     },
     {
       "id": "rutatur-815",
@@ -3670,7 +3435,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-21T17:19:03.757Z"
+      "updatedAt": "2026-12-28T18:14:49.572Z"
     },
     {
       "id": "rutatur-749",
@@ -3767,7 +3532,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple - U$S 749 // PROMO PAGO CONTADO O TRANSFERENCIA U$S 699"
       ],
-      "updatedAt": "2026-12-21T17:19:05.223Z"
+      "updatedAt": "2026-12-28T18:14:50.929Z"
     },
     {
       "id": "rutatur-847",
@@ -3862,7 +3627,7 @@
         "- 1 MENOR DE 06 A 12 AÑOS ACOMPAÑADO MINIMO POR 2 ADULTOS EN LA MISMA HABITACION U$S 549",
         "-COSTO DE LA BUTACA: 299 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-21T17:19:06.634Z"
+      "updatedAt": "2026-12-28T18:14:52.269Z"
     },
     {
       "id": "rutatur-845",
@@ -3919,7 +3684,7 @@
         "SIN CARGO (No le corresponde, servicio abordo, butaca ni seguro de asistencia)",
         "Solo asiento: U$S 299, Incluye: butaca, servicio abordo y seguro de asistencia"
       ],
-      "updatedAt": "2026-12-21T17:19:08.052Z"
+      "updatedAt": "2026-12-28T18:14:53.612Z"
     },
     {
       "id": "rutatur-750",
@@ -4015,7 +3780,7 @@
       "notas": [
         "Precio Por Persona hab. Doble o Triple U$S 749 // PROMO PAGO CONTADO O TRANSFERENENCIA U$S 699"
       ],
-      "updatedAt": "2026-12-21T17:19:09.465Z"
+      "updatedAt": "2026-12-28T18:14:54.962Z"
     },
     {
       "id": "rutatur-571",
@@ -4112,7 +3877,7 @@
         "-COSTO MENORES DE 6 A 12 AÑOS ACOMPAÑADOS MINIMO POR 2 PERSONAS EN LA MISMA HABITACION: U$S 529 //PROMO U$S 479",
         "-MENORES HASTA 5 AÑOS FREE, ACOMPAÑADOS MINIMO POR 2 ADULTOS EN LA MISMA HABITACION. - COSTO DE LA BUTACA: 229 U$S (Incluye: asiento, servicio a bordo, seguro de asistencia)"
       ],
-      "updatedAt": "2026-12-21T17:19:10.862Z"
+      "updatedAt": "2026-12-28T18:14:56.334Z"
     }
   ]
 }
